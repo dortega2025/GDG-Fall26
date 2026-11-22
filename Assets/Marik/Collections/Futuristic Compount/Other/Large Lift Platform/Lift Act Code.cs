@@ -1,4 +1,5 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class LiftActCode : MonoBehaviour
@@ -20,6 +21,10 @@ public class LiftActCode : MonoBehaviour
     [Header("Debug")]
     [SerializeField] float distanceFromEnd;
 
+    private float prevX;
+
+    private float distFromCentX;
+    private float distFromCentY;
     private GameObject player;
     private SpriteRenderer[] sRenders;
     private Sprite ogSprite;
@@ -28,6 +33,7 @@ public class LiftActCode : MonoBehaviour
 
     void Start()
     {
+        prevX = liftToActivate.transform.position.x;
         sRenders = new SpriteRenderer[rails.Length];
         FindPlayer();
         finalPos = finalPosObj.transform.position;
@@ -38,6 +44,8 @@ public class LiftActCode : MonoBehaviour
             sRenders[i] = rails[i].GetComponent<SpriteRenderer>();
         }
         
+        distFromCentX = liftToActivate.GetComponent<SpriteRenderer>().size.x;
+        distFromCentY = liftToActivate.GetComponent<SpriteRenderer>().size.y + 5;
     }
 
 
@@ -70,8 +78,12 @@ public class LiftActCode : MonoBehaviour
 
     private void AdjustPlayer()
     {
-        Rigidbody2D pRigBode = player.GetComponent<Rigidbody2D>();
-        pRigBode.linearVelocity += rigBod.linearVelocity - new Vector2(0, rigBod.linearVelocity.y*1f);
+        if (Mathf.Abs(player.transform.position.x - liftToActivate.transform.position.x) < distFromCentX &&
+            Mathf.Abs(player.transform.position.y - liftToActivate.transform.position.y) < distFromCentY)
+        {
+            player.transform.position = player.transform.position + new Vector3(Mathf.Abs(prevX - liftToActivate.transform.position.x), 0, 0);
+        }
+        prevX = liftToActivate.transform.position.x;
     }
 
     private void Move()

@@ -59,8 +59,17 @@ TagManager:
   - name: Enemies
     uniqueID: 955606887
     locked: 0
+  - name: Enemy Weopons
+    uniqueID: 2658839211
+    locked: 0
   - name: Player
     uniqueID: 3604182893
+    locked: 0
+  - name: Player Weopon
+    uniqueID: 1333791531
+    locked: 0
+  - name: Player Projectile
+    uniqueID: 1337200287
     locked: 0
   - name: Projectile
     uniqueID: 2017270667

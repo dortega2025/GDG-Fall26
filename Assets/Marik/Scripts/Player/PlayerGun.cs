@@ -1,0 +1,162 @@
+using System;
+using Unity.Mathematics;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class PlayerGunBase : MonoBehaviour
+{
+    //Important!!
+    //Gun should point upwards at default
+    [SerializeField] public bool isPreview;
+
+    [Header("General")]
+    [SerializeField] public int maxAmmo; // -10 means infinite
+    [SerializeField] public float standeredBulletLifetime;
+    [SerializeField] public float standeredBulletSpread;
+    [SerializeField] public float standeredattackCooldown;
+    [SerializeField] public int standeredPierce;
+    [SerializeField] public float standeredVelocity;
+    [SerializeField] public GameObject bulletPrefab;
+    [SerializeField] public GameObject weoponObj;
+
+    [Header("General Reload")]
+    [SerializeField] public GameObject reloadAnimation;
+    [SerializeField] public GameObject ammoUIPrefab;
+    [SerializeField] public Vector3 UiSpawnLoc;
+    public Canvas UIObject;
+    public GameObject ammoUI;
+
+    [Header("General Damage")]
+    [SerializeField] public float standeredAttackDamage;
+    [SerializeField] public float standeredDeffenceShred;
+    [SerializeField] public float standeredDeffenceIgnore;
+
+    [Header("General Positoning")]
+    [SerializeField] public GameObject standeredAttackOutput;
+
+    [Header("General Sound")]
+    [SerializeField] public AudioSource standeredFireSFX;
+    [SerializeField] public AudioSource standeredaltFireSFX;
+    [SerializeField] public AudioSource standeredReloadSFX;
+
+    [Header("No Touch")]
+    public int currAmmo;
+    public float timeTillAction = 0;
+    public float adjAngle;
+    public SpriteRenderer sprRen;
+    public MarikPlayer parentControl;
+    public Sprite defaultGunSprite;
+
+    private Camera camera;
+    void Awake()
+    {
+        parentControl = transform.GetComponentInParent<MarikPlayer>();
+        sprRen = weoponObj.GetComponent<SpriteRenderer>();
+        defaultGunSprite = sprRen.sprite;
+        currAmmo = maxAmmo;
+        camera = Camera.main;
+
+        if (!isPreview)
+        {
+            UIObject = FindAnyObjectByType<Canvas>();
+            if (ammoUIPrefab != null)
+            {
+                PrepairAmmoUI();
+            }
+        }
+    }
+
+    void  FixedUpdate()
+    {
+        GenUpdate();
+    }
+
+    public void PointTowardsMouseCurser()
+    {
+        float mousePosX = Mouse.current.position.x.ReadValue();
+        float mousePosY = Mouse.current.position.y.ReadValue();
+        Vector3 mousePos = new Vector3(mousePosX, mousePosY, 0f);
+        mousePos = camera.ScreenToWorldPoint(mousePos);
+        Vector3 direction = mousePos - transform.position;
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90;
+        angle = Mathf.Repeat(angle, 360);
+        angle -= transform.rotation.z;
+        transform.eulerAngles = new Vector3(0, 0, angle);
+    }
+
+    public bool IsFreeToAction(int ammo, float time)
+    {
+        return (ammo >= 1 || ammo <= -10) && time <= 1;
+    }
+
+    public void GenUpdate()
+    {
+        PointTowardsMouseCurser();
+        if (timeTillAction > 0) {timeTillAction--;}
+    }
+
+    public void PassStanderedStatsToBullet(GameObject bullet)
+    {
+        PlayerBulletBase bulletTypeD = bullet.GetComponent<PlayerBulletBase>();
+        if (bulletTypeD != null)
+        {
+            bulletTypeD.damage = standeredAttackDamage;
+            bulletTypeD.DeffenceShred = standeredDeffenceShred;
+            bulletTypeD.DeffenceIgnore = standeredDeffenceShred;
+            bulletTypeD.pierce = standeredPierce;
+            bulletTypeD.bulletLifetime = standeredBulletLifetime;
+            return;
+        }
+    }
+
+    public Vector2 GunRotationToVector2(float spread = 0, float degreeOffset = 0)
+    {
+        Vector3 r1 = transform.rotation * Quaternion.Euler(0, 0, 90 + degreeOffset) * Quaternion.Euler(0, 0, UnityEngine.Random.Range(-spread, spread)) * Vector3.right;
+        quaternion q1 = Quaternion.Euler(r1);
+        return new Vector2(r1.x, r1.y);
+    }
+    
+    public void FlipWeoponXIfNeeded()
+    {
+        adjAngle = transform.eulerAngles.z + 180;
+        if (adjAngle > 360 &&  adjAngle < 538)
+        {
+            sprRen.flipX = false;
+        }
+        else
+        {
+            sprRen.flipX = true;
+        }
+    }
+    
+    public void PrepairAmmoUI(bool autoUpdate = true)
+    {
+        ammoUI = Instantiate(ammoUIPrefab, UIObject.transform);
+        ammoUI.transform.position = UiSpawnLoc;
+        ammoUI.GetComponent<ShellingsAmmoCount>().refrenceScript = GetComponent<PlayerGunBase>();
+        ammoUI.GetComponent<ShellingsAmmoCount>().doAutoUpdate = autoUpdate;
+    }
+    //Placeholder
+    public virtual void Fire()
+    {
+        if (IsFreeToAction(currAmmo, timeTillAction))
+        {
+            if (standeredFireSFX != null) {standeredFireSFX.Play();}
+
+            currAmmo--;
+            timeTillAction = standeredattackCooldown;
+            GameObject bullet = Instantiate(bulletPrefab, standeredAttackOutput.transform.position, transform.rotation);
+            bullet.GetComponent<Rigidbody2D>().AddForce(GunRotationToVector2().normalized*standeredVelocity, ForceMode2D.Impulse);
+            PassStanderedStatsToBullet(bullet);
+        }
+    }
+
+    public virtual void AltFire()
+    {
+        
+    }
+
+    public virtual void Reload()
+    {
+    }
+}

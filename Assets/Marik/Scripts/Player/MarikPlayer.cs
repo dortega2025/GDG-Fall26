@@ -8,18 +8,16 @@ using static Unity.Cinemachine.SplineAutoDolly;
 public class MarikPlayer : MonoBehaviour
 {
     [Header("ShootSettings")]
-    [SerializeField] private float AtkSpeed;
-    [SerializeField] private float AtkTimer;
-    [SerializeField] private float BulletSpeed;
-    [SerializeField] private float Atk;
-    [SerializeReference] private GameObject bulletprefab;
-    [SerializeReference] private GameObject Generator;
+    [SerializeField] private GameObject playerGun;
+
+    private PlayerGunBase playerGunScript;
 
     [Header("Movement Settings")]
     [SerializeField] private float speed = 8f;
     [SerializeField] private float jumpForce = 12f;
     [SerializeField] private float jumpCount = 0;
     [SerializeField] private float jumpMAX = 2;
+    private bool pauseMovement;
 
     [Header("Dash Settings")]
     [SerializeField] private float dashPower = 24f;
@@ -42,8 +40,6 @@ public class MarikPlayer : MonoBehaviour
     [Header("Health and Damage and Stuff")]
     [SerializeField] private Health health; //temp to handle damage
     
-
-
     private Rigidbody2D rb;
     private Vector2 moveInput;
 
@@ -53,8 +49,14 @@ public class MarikPlayer : MonoBehaviour
     private bool isDashing;
     private float lastFacingDirection = 1f; 
 
+    //Other
+    private float normSpeed;
+
     void Start()
     {
+        normSpeed = speed;
+        playerGunScript = playerGun.GetComponent<PlayerGunBase>();
+
         SquishScaleX = Squish.transform.localScale.x;
         SquishScaleY = Squish.transform.localScale.y;
         rb = GetComponent<Rigidbody2D>();
@@ -63,11 +65,28 @@ public class MarikPlayer : MonoBehaviour
         GlobalAmmo.handgunAmmoCount = GlobalAmmo.handgunAmmoCountMax;
     }
 
+    void FixedUpdate()
+    {
+        // Stop normal movement physics if the player is currently dashing
+        if (isDashing) return;
+
+        // Normal movement
+        if (!pauseMovement) {rb.linearVelocity = new Vector2(moveInput.x * speed, rb.linearVelocity.y);}
+    
+        if (IsGrounded())
+        {
+            jumpCount = jumpMAX;
+        }
+
+        TurnCheck();
+    }
+
+    ///Movement
     // Handles WASD / Left Stick Left and Right
     public void Move(InputAction.CallbackContext context)
     {
         moveInput = context.ReadValue<Vector2>();
-
+        
         // Track the last direction the player moved so they can dash 
         // even if they standing still when they press the dash button.
         if (moveInput.x != 0)
@@ -75,12 +94,10 @@ public class MarikPlayer : MonoBehaviour
             lastFacingDirection = Mathf.Sign(moveInput.x);
         }
     }
-
-    
-
     // Handles the Space Key / Jump Button Action
     public void Jump(InputAction.CallbackContext context)
     {
+        if (pauseMovement) {return;}
          // 1. ONLY trigger when the button is first pressed down
         if (!context.started) return;
 
@@ -103,11 +120,10 @@ public class MarikPlayer : MonoBehaviour
         }
     
     }
-    
-
-    // NEW: Handles the Dash Button Action
+    //Handles the Dash Button Action
     public void Dash(InputAction.CallbackContext context)
     {
+        if (pauseMovement) {return;}
         // Trigger the dash only when the button is first pressed down
         if (context.performed) Debug.Log("Dash Button Pressed"); 
         if (context.performed && canDash)
@@ -116,70 +132,6 @@ public class MarikPlayer : MonoBehaviour
             Debug.Log("PerformDashTriggered");
         }
     }
-
-    //Temp code that uses the player input key 'z' to take damage. Eventually this will need to get replaced.
-    public void TempTakeDamage(InputAction.CallbackContext context)
-    {
-
-        if (context.started)
-        {
-        health.TakeDamage(10);
-        }
-        //Squish
-        if (isDashing && Squish.transform.localScale.y <= 1)
-        {
-            if (Squish.transform.localScale.y - SquishAmount >= SquishMax)
-            {
-                SquishScaleY -= SquishAmount;
-                Squish.transform.localScale = new Vector3(1, SquishScaleY, 0);
-            }
-        }
-        else if (isDashing == false)
-        {
-            
-                if (Squish.transform.localScale.y + SquishAmount <= 1)
-                {
-                    SquishScaleY += SquishAmount;
-                    Squish.transform.localScale = new Vector3(1, SquishScaleY, 0);
-                }
-                else
-                {
-                 SquishScaleY = 1;
-                 Squish.transform.localScale = new Vector3(1, SquishScaleY, 0);
-                }
-
-        }
-            
-        
-    }
-
-    void FixedUpdate()
-    {
-        
-        // Stop normal movement physics if the player is currently dashing
-        if (isDashing) return;
-
-        // Normal movement
-        rb.linearVelocity = new Vector2(moveInput.x * speed, rb.linearVelocity.y);
-    
-        if (IsGrounded())
-        {
-            jumpCount = jumpMAX;
-        }
-
-        turnCheck();
-
-        if (AtkTimer >= 0 && AtkTimer - 1 >=0)
-        {
-            AtkTimer -= 1;
-        }
-        else
-        {
-            AtkTimer = 0;
-        }
-
-    }
-
     // Coroutine to handle the dash burst safely outside FixedUpdate
     private IEnumerator PerformDash()
     {
@@ -215,9 +167,7 @@ public class MarikPlayer : MonoBehaviour
         return Physics2D.OverlapCircle(groundCheck.position, 0.2f, groundLayer);
     }
 
-    
-
-    private void turnCheck()
+    private void TurnCheck()
     {
         if (lastFacingDirection > 0 && !IsFacingRight )
         {
@@ -245,29 +195,58 @@ public class MarikPlayer : MonoBehaviour
             IsFacingRight = !IsFacingRight;
         }
     }
-    public void OnClick(InputAction.CallbackContext context)
+    
+    ///Gun Control
+    public void StanderedFire(InputAction.CallbackContext context)
     {
-        if (context.performed && AtkTimer <= 0)//&& CanShoot
+        if (context.performed)
         {
-            AtkTimer = AtkSpeed;
-            Shoot();
+            playerGunScript.Fire();
         }
-       
     }
-    void Shoot()
+
+    public void AltFire(InputAction.CallbackContext context)
     {
-        GameObject bullet;
-        float mousePosX = Mouse.current.position.x.ReadValue();
-        float mousePosY = Mouse.current.position.y.ReadValue();
-        Vector3 mousePos = new Vector3(mousePosX, mousePosY, 0);
-        mousePos = Camera.main.ScreenToWorldPoint(mousePos);
-        Vector3 direction = mousePos - transform.position;
-        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90;
-        angle = Mathf.Repeat(angle, 360);
-        angle = angle - transform.rotation.z;
-        direction.z= 0;
-        direction = direction.normalized;
-        bullet = Instantiate(bulletprefab, Generator.transform.position, Quaternion.Euler(0, 0, angle));
-        bullet.GetComponent<Rigidbody2D>().AddForce(direction * BulletSpeed, ForceMode2D.Impulse);
+        if (context.performed)
+        {
+            playerGunScript.AltFire();
+        }
+    }
+
+    public void Reload(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            playerGunScript.Reload();
+        }
+    }
+
+    ///Other
+    public void InintMovePause()
+    {
+        speed = 0;
+        rb.linearVelocityX = 0;
+        pauseMovement = true;
+    }
+
+    public void UnpauseMovement()
+    {
+        speed = normSpeed;
+        pauseMovement = false;
+    }
+
+    public bool GetMovementPauseState()
+    {
+        return pauseMovement;
+    }
+
+    public bool IsPlayerFacingRight()
+    {
+        return IsFacingRight;
+    }
+
+    public bool IsGoundedPub()
+    {
+        return IsGrounded();
     }
 }
