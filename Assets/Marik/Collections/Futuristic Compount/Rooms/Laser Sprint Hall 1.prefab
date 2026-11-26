@@ -78,8 +78,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1122292945
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 233045751514169403, guid: 4c2e015363924a6b283940ced5d7fb5e, type: 3}
@@ -136,7 +136,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 85630316551111658}
+  m_Father: {fileID: 4621156304452119981}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &377808329652743446
 SpriteRenderer:
@@ -183,8 +183,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1093494893
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 9eeca43b73bfcaa11afa32392b012fa0, type: 3}
@@ -461,8 +461,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1689216239
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1597059158222952587, guid: efa936c2adccf0ae3a99a2efea388730, type: 3}
@@ -570,7 +570,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 5690697411657381571}
   - {fileID: 6377672895651403657}
   - {fileID: 3094880529241001063}
   - {fileID: 124162863558390844}
@@ -798,8 +797,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1122292945
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 233045751514169403, guid: 4c2e015363924a6b283940ced5d7fb5e, type: 3}
@@ -906,8 +905,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2017270667
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1048135767, guid: e2408381dd1110cc98bff0848ba16d1d, type: 3}
@@ -1039,6 +1038,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 5690697411657381571}
   - {fileID: 7396154866314103762}
   - {fileID: 1343970649326116803}
   - {fileID: 3326499425462096464}
@@ -1128,8 +1128,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1122292945
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 233045751514169403, guid: 4c2e015363924a6b283940ced5d7fb5e, type: 3}
@@ -1235,8 +1235,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1689216239
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5acdffd16af6d653db6d1c421fcf0910, type: 3}
@@ -1402,8 +1402,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1689216239
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5acdffd16af6d653db6d1c421fcf0910, type: 3}
@@ -1675,6 +1675,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1 (4)
@@ -1815,6 +1823,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1 (2)
@@ -1884,6 +1900,14 @@ PrefabInstance:
     - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Size.y
       value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name
@@ -2017,6 +2041,14 @@ PrefabInstance:
       propertyPath: m_Size.y
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name
       value: Futuristic Tile 1 (2)
@@ -2062,6 +2094,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -2235,6 +2275,14 @@ PrefabInstance:
       propertyPath: m_Size.y
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name
       value: Futuristic Tile 1 (2)
@@ -2309,6 +2357,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1 (1)
@@ -2371,6 +2427,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name
       value: Futuristic Tile 1 (1)
@@ -2400,6 +2464,14 @@ PrefabInstance:
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Offset.x
       value: 0.000015258789
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -2486,6 +2558,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -2663,6 +2743,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1 (1)
@@ -2733,6 +2821,14 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name
       value: Futuristic Tile 1 (1)
@@ -2778,6 +2874,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -2911,6 +3015,14 @@ PrefabInstance:
       propertyPath: m_Offset.x
       value: 0.000015258789
       objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
       value: Platform (3)
@@ -3025,6 +3137,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1 (2)
@@ -3099,6 +3219,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1
@@ -3140,6 +3268,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -3271,6 +3407,14 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 498b00fd38b3090009c9e1cfe336d4f9, type: 3}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name
       value: Futuristic Tile 1
@@ -3316,6 +3460,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -3469,6 +3621,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
       value: Platform (7)
@@ -3533,11 +3693,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Size.x
-      value: 4.103485
+      value: 5.8142395
       objectReference: {fileID: 0}
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Offset.x
-      value: -0.008590698
+      value: -0.265213
       objectReference: {fileID: 0}
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_SpriteTilingProperty.drawMode
@@ -3554,6 +3714,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -3641,6 +3809,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
       value: Platform (2)
@@ -3705,11 +3881,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Size.x
-      value: 55.670288
+      value: 58.044098
       objectReference: {fileID: 0}
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Offset.x
-      value: 0.38830566
+      value: 0.10183716
       objectReference: {fileID: 0}
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_UsedByEffector
@@ -3721,15 +3897,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 261475222288966215, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_SpriteTilingProperty.newSize.x
-      value: 55
+      value: 57
       objectReference: {fileID: 0}
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Size.x
-      value: 55
+      value: 57
       objectReference: {fileID: 0}
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -3737,7 +3921,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6644793542977553924, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 147
+      value: 146.26
       objectReference: {fileID: 0}
     - target: {fileID: 6644793542977553924, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3816,6 +4000,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -3927,6 +4119,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1 (3)
@@ -4001,6 +4201,14 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1
@@ -4074,6 +4282,14 @@ PrefabInstance:
       propertyPath: m_Size.y
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
+      objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name
       value: Futuristic Tile 1 (1)
@@ -4136,6 +4352,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1 (3)
@@ -4181,6 +4405,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -4267,6 +4499,14 @@ PrefabInstance:
     - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_DrawMode
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336187376370105539, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 5898703846351580156, guid: c8892a122d1cb4c3ab89c4e212bae934, type: 3}
       propertyPath: m_Name
@@ -4436,6 +4676,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747373754596894817, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1093494893
+      objectReference: {fileID: 0}
     - target: {fileID: 6244240277587759656, guid: 67b143db38a6231e3af934bae64fb4dc, type: 3}
       propertyPath: m_Name
       value: Futuristic Background Tile 1
@@ -4505,6 +4753,14 @@ PrefabInstance:
     - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Size.y
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 977758337231002483, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1689216239
       objectReference: {fileID: 0}
     - target: {fileID: 7854000181178549961, guid: b4c723a96babf6554b2aea46e4a26241, type: 3}
       propertyPath: m_Name

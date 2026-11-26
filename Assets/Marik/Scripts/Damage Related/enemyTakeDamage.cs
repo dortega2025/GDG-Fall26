@@ -20,6 +20,7 @@ public class enemyTakeDamage : MonoBehaviour
     [SerializeField] private GameObject OnHitSound;
     [SerializeField] private GameObject OnInvincibilityHitSound;
 
+    [Header("Debug")]
     private float timeToVincibility = 0;
     public float damage = -1;
     public float defenceShred = 1;
@@ -80,7 +81,7 @@ public class enemyTakeDamage : MonoBehaviour
 
                 if (deathToon != null)
                 {
-                    Instantiate(deathToon);
+                    Instantiate(deathToon, transform.position, transform.rotation);
                 }
             }
         }
@@ -113,16 +114,13 @@ public class enemyTakeDamage : MonoBehaviour
     {
         if (damage == -1)
             {
-            P_Bullet_M bulletMDamage = damageSource.GetComponent<P_Bullet_M>();
-            BulletsKybrick bulletKDamage = damageSource.gameObject.GetComponent<BulletsKybrick>();
-            Bullet Bullet = damageSource.gameObject.GetComponent<Bullet>();
-            PlayerBulletBase bulletGen= damageSource.gameObject.GetComponent<PlayerBulletBase>();;
+            BulletsKybrick bulletKDamage = damageSource.GetComponent<BulletsKybrick>();
+            Bullet Bullet = damageSource.GetComponent<Bullet>();
+            PlayerBulletBase bulletGen= damageSource.GetComponent<PlayerBulletBase>();;
             
             if (bulletGen != null) {damage = bulletGen.damage; defenceShred = bulletGen.DeffenceShred; defenceIgnore = bulletGen.DeffenceIgnore;}
-            else if (bulletMDamage != null) {damage = bulletMDamage.damage; defenceShred = bulletMDamage.defenceShred; defenceIgnore = bulletMDamage.defenceIgnore;} 
             //else if (bulletKDamage != null) {damage = PlayerInputKybrick.Atk;}
             else if (Bullet != null) {damage = Bullet.damage;}
-            Debug.Log(damage);
         }
         TakeDamage(damage, defenceShred, defenceIgnore);
     }

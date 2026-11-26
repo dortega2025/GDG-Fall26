@@ -68,8 +68,6 @@ public class Lancer_Boss : MonoBehaviour
 
     //Player related
     private Vector3 psudoPlayerPos;
-    private PlayerInput playerScript;
-    private float playerSpeed;
 
     //Speeds
     private float xSpeed;
@@ -82,7 +80,7 @@ public class Lancer_Boss : MonoBehaviour
     void Start()
     {
         mydamageScr = GetComponent<enemyTakeDamage>();
-        mydamageScr.ignoreDamage = false;
+        mydamageScr.ignoreDamage = true;
         FindPlayer();
         SetUpPlayerLogic();
         ConstructSheildingArrays();
@@ -91,7 +89,6 @@ public class Lancer_Boss : MonoBehaviour
 
         spawnedAlarm = Instantiate(alarmLoop);
         
-        playerScript = player.GetComponent<PlayerInput>();
         xSpeed = 10f;//= playerScript.speed;
     }
 
@@ -451,7 +448,7 @@ public class Lancer_Boss : MonoBehaviour
     private void OnDestroy()
     {
         Destroy(spawnedAlarm);
-        spawnedAlarm = Instantiate(postMortomAlarm);
+        spawnedAlarm = Instantiate(postMortomAlarm, transform.position, transform.rotation);
         Destroy(rotatingShield);
     }
     private void FindPlayer()

@@ -78,8 +78,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1636128085
+  m_SortingLayer: 5
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: d5c9171209916142fbaf6976ab0d9582, type: 3}
@@ -366,8 +366,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 955606887
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4cc1e6f72ee4dd2d782117d492785959, type: 3}
@@ -442,10 +442,14 @@ MonoBehaviour:
   activateFunction: 0
   functionName: 0
   instantiateOnDestroy: 1
-  prefab: {fileID: 3574723555612442791, guid: 43cc9a464e75ce895b007cafe65c4443, type: 3}
+  prefab: {fileID: 3115293895485376943, guid: 494b301b1746f9f0c86385c65370074f, type: 3}
   deathToon: {fileID: 933653848248495071, guid: cb9cdc8c88c4dff119bcaef2b2149927, type: 3}
   OnHitSound: {fileID: 0}
   OnInvincibilityHitSound: {fileID: 0}
+  damage: -1
+  defenceShred: 1
+  defenceIgnore: 0
+  ignoreDamage: 0
 --- !u!61 &8981685922093711855
 BoxCollider2D:
   m_ObjectHideFlags: 0

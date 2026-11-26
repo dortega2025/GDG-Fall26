@@ -217,6 +217,14 @@ PrefabInstance:
       propertyPath: startOff
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4343989488585002462, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
+      propertyPath: m_SortingLayer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343989488585002462, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 2017270667
+      objectReference: {fileID: 0}
     - target: {fileID: 8330501387526275757, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
       propertyPath: m_Name
       value: Basic Laser Prefab (1)
@@ -292,6 +300,14 @@ PrefabInstance:
       propertyPath: startOff
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4343989488585002462, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
+      propertyPath: m_SortingLayer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343989488585002462, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 2017270667
+      objectReference: {fileID: 0}
     - target: {fileID: 8330501387526275757, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
       propertyPath: m_Name
       value: Basic Laser Prefab
@@ -366,6 +382,14 @@ PrefabInstance:
     - target: {fileID: 1429500832430862085, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
       propertyPath: doContinuesDamage
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343989488585002462, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
+      propertyPath: m_SortingLayer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343989488585002462, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 2017270667
       objectReference: {fileID: 0}
     - target: {fileID: 8330501387526275757, guid: 1b67c2a38a1ce635fabf30eb0ff60bde, type: 3}
       propertyPath: m_Name

@@ -37,7 +37,7 @@ public class MRoomCreationControl : MonoBehaviour
     ///
     private GameObject[][] zOptionsAll;
     
-    void Awake()
+    void Start()
     {
         if (playerPrefab != null)
         {

@@ -20,7 +20,7 @@ TagManager:
   - Ground
   - Enemies
   - Terrain
-  - 
+  - Ignore Collision
   - 
   - 
   - 
@@ -70,6 +70,9 @@ TagManager:
     locked: 0
   - name: Player Projectile
     uniqueID: 1337200287
+    locked: 0
+  - name: Pick Ups
+    uniqueID: 998906509
     locked: 0
   - name: Projectile
     uniqueID: 2017270667

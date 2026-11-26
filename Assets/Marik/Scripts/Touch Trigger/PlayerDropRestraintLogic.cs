@@ -26,10 +26,8 @@ public class PlayerDropRestraintLogic : MonoBehaviour
     // Update is called once per frame
     void FixedUpdate()
     {
-        if (!active)
-        {
-            return;
-        }
+        if (!active) return;
+
         if ((player.transform.position.y < (lowestY - activePositson.y) && useLowestY) || ((player.transform.position.y > (lowestY - activePositson.y)) && useHeighestY))
         {
             rigBod.linearDamping = 0;
@@ -43,7 +41,7 @@ public class PlayerDropRestraintLogic : MonoBehaviour
         if (Collider2D.gameObject.tag == "Player")
         {
             active = true;
-            activePositson= player.transform.position;
+            activePositson = player.transform.position;
             rigBod.linearDamping = maxSpeed;
             Debug.Log("Player max speed slowed.");
         }

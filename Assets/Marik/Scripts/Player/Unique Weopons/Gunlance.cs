@@ -30,21 +30,21 @@ public class Gunlance : PlayerGunBase
         {
             timeTillUnpauseMovement--;
 
-            if (lastAction == "Reload")
+            if (lastAction == "Reload" && reloadAni != null)
             {
                 int dir = -1; if (parentControl.IsPlayerFacingRight()) {dir = 1;}
                 reloadAni.transform.position = transform.position + new Vector3(dir, 1, 0);
             }
-
         }
         else if (parentControl.GetMovementPauseState())
         {
             parentControl.UnpauseMovement();
-
-            if (lastAction == "Reload")
+        }
+        else
+        {
+            if (sprRen.sprite == null)
             {
                 sprRen.sprite = defaultGunSprite;
-                lastAction = null;
             }
         }
     }
@@ -54,12 +54,12 @@ public class Gunlance : PlayerGunBase
         if (IsFreeToAction(currAmmo, timeTillAction))
         {
             currAmmo--;
-            timeTillAction = standeredattackCooldown;
+            timeTillAction = standeredAttackCooldown;
             CreateShelling();
 
             timeTillUnpauseMovement = timeToPauseMovementAfterStdFire;
             parentControl.InintMovePause();
-            playerBod.AddForce(GunRotationToVector2(0, 180)*standeredFireRecoil, ForceMode2D.Force); 
+            playerBod.AddForce(GunRotationToVector2(0, 180)*standeredFireRecoil, ForceMode2D.Impulse); 
             lastAction = "Fire";
         }
     }
@@ -73,7 +73,6 @@ public class Gunlance : PlayerGunBase
     {
         
     }
-
     public override void Reload()
     {
         if (IsFreeToAction(5, timeTillAction) && parentControl.IsGoundedPub())
@@ -94,4 +93,7 @@ public class Gunlance : PlayerGunBase
             timeTillAction = timeToPauseMovementAfterReload;
         }
     }
+
+    public override void HoldFire() {}
+
 }

@@ -48,7 +48,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LaserBarrage
   spawnType: 1
-  offsetFromPlayer: {x: 15, y: 15, z: 0}
+  offsetFromPlayer: {x: 3, y: 3, z: 0}
   spawnPositions: []
   adjustToBeRelitiveToSelf: 1
 --- !u!114 &1709573642425790090
@@ -92,7 +92,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22d4dfd20a9dd46faaf4f686b591870b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnRandomLasers
-  Cooldown: 50
+  Cooldown: 40
   positionGetter: {fileID: 5348306542056535652}
   laserControl: {fileID: 1709573642425790090}
   lockToVertical: 0

@@ -28,6 +28,7 @@ public class BasicEnemyBullet : MonoBehaviour
     public bool collidesWithFriendly;
     public bool collidesWithFriendlyBullets;
     public bool collidesWithPlayerBullets;
+    public bool collidesWithPltforms;
 
     private GameObject healthLogic;
     private Health health;
@@ -103,6 +104,9 @@ public class BasicEnemyBullet : MonoBehaviour
 
             case "PBullet":
                 if (collidesWithPlayerBullets) {Destroy(gameObject);}
+            break;
+            case "Platform":
+                if (collidesWithPltforms) Destroy(gameObject);
             break;
 
             default:

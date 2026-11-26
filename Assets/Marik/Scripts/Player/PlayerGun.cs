@@ -13,7 +13,7 @@ public class PlayerGunBase : MonoBehaviour
     [SerializeField] public int maxAmmo; // -10 means infinite
     [SerializeField] public float standeredBulletLifetime;
     [SerializeField] public float standeredBulletSpread;
-    [SerializeField] public float standeredattackCooldown;
+    [SerializeField] public float standeredAttackCooldown;
     [SerializeField] public int standeredPierce;
     [SerializeField] public float standeredVelocity;
     [SerializeField] public GameObject bulletPrefab;
@@ -44,13 +44,13 @@ public class PlayerGunBase : MonoBehaviour
     public float timeTillAction = 0;
     public float adjAngle;
     public SpriteRenderer sprRen;
-    public MarikPlayer parentControl;
+    public PlayerBase parentControl;
     public Sprite defaultGunSprite;
 
     private Camera camera;
     void Awake()
     {
-        parentControl = transform.GetComponentInParent<MarikPlayer>();
+        parentControl = transform.GetComponentInParent<PlayerBase>();
         sprRen = weoponObj.GetComponent<SpriteRenderer>();
         defaultGunSprite = sprRen.sprite;
         currAmmo = maxAmmo;
@@ -58,6 +58,7 @@ public class PlayerGunBase : MonoBehaviour
 
         if (!isPreview)
         {
+            GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerBase>().SetWeapon(gameObject);
             UIObject = FindAnyObjectByType<Canvas>();
             if (ammoUIPrefab != null)
             {
@@ -73,9 +74,7 @@ public class PlayerGunBase : MonoBehaviour
 
     public void PointTowardsMouseCurser()
     {
-        float mousePosX = Mouse.current.position.x.ReadValue();
-        float mousePosY = Mouse.current.position.y.ReadValue();
-        Vector3 mousePos = new Vector3(mousePosX, mousePosY, 0f);
+        Vector3 mousePos = new Vector3(Mouse.current.position.x.ReadValue(), Mouse.current.position.y.ReadValue(), 0f);
         mousePos = camera.ScreenToWorldPoint(mousePos);
         Vector3 direction = mousePos - transform.position;
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90;
@@ -144,19 +143,16 @@ public class PlayerGunBase : MonoBehaviour
             if (standeredFireSFX != null) {standeredFireSFX.Play();}
 
             currAmmo--;
-            timeTillAction = standeredattackCooldown;
+            timeTillAction = standeredAttackCooldown;
             GameObject bullet = Instantiate(bulletPrefab, standeredAttackOutput.transform.position, transform.rotation);
             bullet.GetComponent<Rigidbody2D>().AddForce(GunRotationToVector2().normalized*standeredVelocity, ForceMode2D.Impulse);
             PassStanderedStatsToBullet(bullet);
         }
     }
 
-    public virtual void AltFire()
-    {
-        
-    }
+    public virtual void AltFire() {}
 
-    public virtual void Reload()
-    {
-    }
+    public virtual void Reload() {}
+
+    public virtual void HoldFire(){}
 }

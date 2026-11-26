@@ -127,8 +127,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2017270667
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2870418557669574558, guid: aff0c23cabc63e967b2121281066ceb4, type: 3}
@@ -163,6 +163,7 @@ MonoBehaviour:
   timeToWarning: 35
   timeToTrigger: 55
   timeToKeepFiring: 10
+  doContinuesDamage: 0
   startOff: 0
   sound: {fileID: 2055172000794048757}
   damage: 5
