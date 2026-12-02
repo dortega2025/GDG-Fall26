@@ -602,8 +602,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoomCode
   StartRoom: {fileID: 2774285860089267865}
   EndRoom: {fileID: 3064994733921188288}
-  Zone: HauntedDungeon
-  PlayerCheck: {fileID: 0}
+  Zone: s
+  PlayerCheck: {fileID: 1830183520238049612, guid: 73221b94fc77fc34a8e2e873aaaf2471, type: 3}
   BossRoom: 0
   TranHall: 0
 --- !u!1 &3422368568029903091

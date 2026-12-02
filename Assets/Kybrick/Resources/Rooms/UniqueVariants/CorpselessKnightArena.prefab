@@ -243,7 +243,7 @@ Transform:
   m_GameObject: {fileID: 2954656482882631551}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 110, y: -16, z: 0}
+  m_LocalPosition: {x: 64, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -264,10 +264,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acdd2f02ab181134387f842a0e2b01f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomCode
-  StartRoom: {fileID: 0}
+  StartRoom: {fileID: 2954656482882631551}
   EndRoom: {fileID: 5816643408661829307}
-  Zone: HauntedDungeon
-  PlayerCheck: {fileID: 0}
+  Zone: s
+  PlayerCheck: {fileID: 1830183520238049612, guid: 73221b94fc77fc34a8e2e873aaaf2471, type: 3}
   BossRoom: 1
   TranHall: 0
 --- !u!1 &4109638445387287401
@@ -813,7 +813,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayer
-      value: -2
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayerID
@@ -1963,7 +1963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayer
-      value: -2
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayerID
