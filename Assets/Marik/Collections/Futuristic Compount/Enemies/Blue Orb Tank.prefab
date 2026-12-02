@@ -77,8 +77,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2017270667
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5947130998285006794, guid: 094d7bf07e15ca54da95bba3a7a916f4, type: 3}
@@ -169,8 +169,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2017270667
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4618502513735811112, guid: 718ec7cd78362dc4fbcc4749c35d34b3, type: 3}
@@ -261,8 +261,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2017270667
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2657993090618179817, guid: 0dd62e0ea1fed3e43b57ed3a9df1df64, type: 3}
@@ -290,6 +290,7 @@ GameObject:
   - component: {fileID: 1714630926222832280}
   - component: {fileID: 8446705243922152935}
   - component: {fileID: 5545111597930122566}
+  - component: {fileID: 8618891810894061177}
   m_Layer: 7
   m_Name: Blue Orb Tank
   m_TagString: Untagged
@@ -362,8 +363,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 955606887
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: fb0a5004c92ee2c4d975889a9d882c24, type: 3}
@@ -548,7 +549,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::enemyTakeDamage
   myHealth: 15
-  defence: 10
+  defence: 15
   invinciblityTime: 0
   lockDamage: 0
   dontDestoryOn0Hp: 0
@@ -559,6 +560,29 @@ MonoBehaviour:
   deathToon: {fileID: 8823948705115525773, guid: 5a87dcd3522beacb9a402b53947b7ca8, type: 3}
   OnHitSound: {fileID: 5403540633125719698, guid: 87099d2b8058eaa3ea48c7450c059dd3, type: 3}
   OnInvincibilityHitSound: {fileID: 5403540633125719698, guid: 87099d2b8058eaa3ea48c7450c059dd3, type: 3}
+  damage: -1
+  defenceShred: 1
+  defenceIgnore: 0
+  ignoreDamage: 0
+--- !u!114 &8618891810894061177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3290765999980170142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbe1039c4516f47d7824e668065c7e78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthDropSpawner
+  healthDrop: {fileID: 5200537650991176820, guid: 315dd6e19b0ff9d16809197f115aa258, type: 3}
+  healthGainByPercent: 0
+  minHealthDrop: 5
+  maxHealthDrop: 25
+  chanceToDropHealth: 50
+  instantDestroy: 0
+  onlyDropOneItem: 0
 --- !u!1 &6297157411503532331
 GameObject:
   m_ObjectHideFlags: 0
@@ -636,8 +660,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2017270667
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6281267112184555157, guid: 97c0d0b24e0419f4198990870624baa1, type: 3}
@@ -728,8 +752,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2017270667
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1627102468108067897, guid: a405391e9637eeb428d0f03cfad37d84, type: 3}

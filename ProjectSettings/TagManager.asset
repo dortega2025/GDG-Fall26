@@ -20,7 +20,7 @@ TagManager:
   - Ground
   - Enemies
   - Terrain
-  - 
+  - Ignore Collision
   - 
   - 
   - 
@@ -44,6 +44,9 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
   - name: Background
     uniqueID: 1093494893
     locked: 0
@@ -53,14 +56,23 @@ TagManager:
   - name: Terrain
     uniqueID: 2605751057
     locked: 0
-  - name: Default
-    uniqueID: 0
-    locked: 0
   - name: Enemies
     uniqueID: 955606887
     locked: 0
+  - name: Enemy Weopons
+    uniqueID: 2658839211
+    locked: 0
   - name: Player
     uniqueID: 3604182893
+    locked: 0
+  - name: Player Weopon
+    uniqueID: 1333791531
+    locked: 0
+  - name: Player Projectile
+    uniqueID: 1337200287
+    locked: 0
+  - name: Pick Ups
+    uniqueID: 998906509
     locked: 0
   - name: Projectile
     uniqueID: 2017270667

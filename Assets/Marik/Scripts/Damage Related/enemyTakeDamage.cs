@@ -3,27 +3,29 @@ using UnityEngine;
 
 public class enemyTakeDamage : MonoBehaviour
 {
-    [SerializeField] float myHealth;
-    [SerializeField] float defence;
-    [SerializeField] float invinciblityTime;
-    [SerializeField] bool lockDamage;
-    [SerializeField] bool dontDestoryOn0Hp;
+    [SerializeField] private float myHealth;
+    [SerializeField] private float defence;
+    [SerializeField] private float invinciblityTime;
+    [SerializeField] public bool lockDamage;
+    [SerializeField] private bool dontDestoryOn0Hp;
 
-    [SerializeField] bool activateFunction; //Must be attached to same obj as this script
-    [SerializeField] string functionName; //Must not need an argument
+    [SerializeField] private bool activateFunction; //Must be attached to same obj as this script
+    [SerializeField] private string functionName; //Must not need an argument
 
-    [SerializeField] bool instantiateOnDestroy;
-    [SerializeField] GameObject prefab;
+    [SerializeField] private bool instantiateOnDestroy;
+    [SerializeField] private GameObject prefab;
 
     [Header("Sounds")]
-    [SerializeField] GameObject deathToon;
-    [SerializeField] GameObject OnHitSound;
-    [SerializeField] GameObject OnInvincibilityHitSound;
+    [SerializeField] private GameObject deathToon;
+    [SerializeField] private GameObject OnHitSound;
+    [SerializeField] private GameObject OnInvincibilityHitSound;
 
+    [Header("Debug")]
     private float timeToVincibility = 0;
-    float damage = -1;
-    float defenceShred = 1;
-    float defenceIgnore = 0;
+    public float damage = -1;
+    public float defenceShred = 1;
+    public float defenceIgnore = 0;
+    public bool ignoreDamage;
 
     private GameObject player;
 
@@ -36,19 +38,28 @@ public class enemyTakeDamage : MonoBehaviour
         if (timeToVincibility > 0) {timeToVincibility--;}
     }
 
-    public void TakeDamage(float DMG, float DShred, float DIgnore)
+    public void TakeDamage(float DMG, float DShred = 0, float DIgnore = 0)
     {
+        if (ignoreDamage) {return;}
         if (timeToVincibility <= 0)
         {
             if (lockDamage) {myHealth --;}
-            else{myHealth -= DMG/((defence - DIgnore)/DShred);}
+            else
+            {
+                DShred++;
+                float dIgnoreAdj = defence - DIgnore;
+                float dShredAdj = dIgnoreAdj/DShred;
+                float finalDef = dShredAdj;
+                if (finalDef < 1){finalDef = 1;}
+
+                myHealth -= DMG/finalDef;
+            }
 
             if (OnHitSound != null)
             {
                 Instantiate(OnHitSound);
             }
 
-            
             timeToVincibility = invinciblityTime;
 
             if (myHealth <= 0)
@@ -70,7 +81,7 @@ public class enemyTakeDamage : MonoBehaviour
 
                 if (deathToon != null)
                 {
-                    Instantiate(deathToon);
+                    Instantiate(deathToon, transform.position, transform.rotation);
                 }
             }
         }
@@ -103,14 +114,13 @@ public class enemyTakeDamage : MonoBehaviour
     {
         if (damage == -1)
             {
-            P_Bullet_M bulletMDamage = damageSource.GetComponent<P_Bullet_M>();
-            BulletsKybrick bulletKDamage = damageSource.gameObject.GetComponent<BulletsKybrick>();
-            Bullet Bullet = damageSource.gameObject.GetComponent<Bullet>();
-
-            if (bulletMDamage != null) {damage = bulletMDamage.damage; defenceShred = bulletMDamage.defenceShred; defenceIgnore = bulletMDamage.defenceIgnore;} 
+            BulletsKybrick bulletKDamage = damageSource.GetComponent<BulletsKybrick>();
+            Bullet Bullet = damageSource.GetComponent<Bullet>();
+            PlayerBulletBase bulletGen= damageSource.GetComponent<PlayerBulletBase>();;
+            
+            if (bulletGen != null) {damage = bulletGen.damage; defenceShred = bulletGen.DeffenceShred; defenceIgnore = bulletGen.DeffenceIgnore;}
             //else if (bulletKDamage != null) {damage = PlayerInputKybrick.Atk;}
             else if (Bullet != null) {damage = Bullet.damage;}
-            Debug.Log(damage);
         }
         TakeDamage(damage, defenceShred, defenceIgnore);
     }

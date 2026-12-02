@@ -1,12 +1,5 @@
-using System.Linq;
-using System.Security;
 using Unity.Mathematics;
-using Unity.Mathematics.Geometry;
-using Unity.VisualScripting;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
-using UnityEngine.InputSystem;
-using UnityEngine.UIElements;
 
 public class Lancer_Boss : MonoBehaviour
 {
@@ -75,8 +68,6 @@ public class Lancer_Boss : MonoBehaviour
 
     //Player related
     private Vector3 psudoPlayerPos;
-    private PlayerInput playerScript;
-    private float playerSpeed;
 
     //Speeds
     private float xSpeed;
@@ -84,10 +75,12 @@ public class Lancer_Boss : MonoBehaviour
 
     //Other
     private float spawnY;
-    
+    private enemyTakeDamage mydamageScr;
 
     void Start()
     {
+        mydamageScr = GetComponent<enemyTakeDamage>();
+        mydamageScr.ignoreDamage = true;
         FindPlayer();
         SetUpPlayerLogic();
         ConstructSheildingArrays();
@@ -96,7 +89,6 @@ public class Lancer_Boss : MonoBehaviour
 
         spawnedAlarm = Instantiate(alarmLoop);
         
-        playerScript = player.GetComponent<PlayerInput>();
         xSpeed = 10f;//= playerScript.speed;
     }
 
@@ -340,11 +332,12 @@ public class Lancer_Boss : MonoBehaviour
     {
         Instantiate(LesserCannonGenFireSound);
         GameObject newProjectile = Instantiate(projectile, lesserCannon.transform.position, lesserCannon.transform.rotation * quaternion.Euler(0, 0, 90));
-        Vector3 r1 = lesserCannon.transform.rotation * Vector3.left;
+        Vector3 r1 = lesserCannon.transform.rotation * Vector3.left ;
         Vector2 r2 = new Vector2(r1.x, r1.y).normalized*speed;
         newProjectile.GetComponent<Rigidbody2D>().AddForce(r2, ForceMode2D.Impulse);
         
     }
+    
 
     private void RotateLesserCannon()
     {
@@ -444,6 +437,7 @@ public class Lancer_Boss : MonoBehaviour
         ResetAfterAttack();
         Destroy(spawnedAlarm);
         spawnedAlarm = Instantiate(phase2Alarm);
+        mydamageScr.ignoreDamage = false;
     }
 
     public void NotBigSurprise()
@@ -454,7 +448,7 @@ public class Lancer_Boss : MonoBehaviour
     private void OnDestroy()
     {
         Destroy(spawnedAlarm);
-        spawnedAlarm = Instantiate(postMortomAlarm);
+        spawnedAlarm = Instantiate(postMortomAlarm, transform.position, transform.rotation);
         Destroy(rotatingShield);
     }
     private void FindPlayer()
