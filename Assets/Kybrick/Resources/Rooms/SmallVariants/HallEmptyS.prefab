@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 870868819747413891}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 4, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -51,15 +51,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acdd2f02ab181134387f842a0e2b01f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomCode
-  SpawnNextRoomPoint: {fileID: 7113226460753714099}
-  RoomStart: {fileID: 870868819747413891}
-  Hall: {fileID: 5607980768554670395, guid: 80ea4bac21700d34ebae76c032fc3c79, type: 3}
-  Placeholder: {fileID: 1830183520238049612, guid: 73221b94fc77fc34a8e2e873aaaf2471, type: 3}
-  Possibilities:
-  - {fileID: 5607980768554670395, guid: 80ea4bac21700d34ebae76c032fc3c79, type: 3}
-  CheckZone: {fileID: 0}
-  Terminate: 1
-  StartHall: 0
+  StartRoom: {fileID: 870868819747413891}
+  EndRoom: {fileID: 7113226460753714099}
+  Zone: s
+  PlayerCheck: {fileID: 1830183520238049612, guid: 73221b94fc77fc34a8e2e873aaaf2471, type: 3}
+  BossRoom: 0
   TranHall: 0
 --- !u!1 &908215900664956713
 GameObject:
@@ -190,7 +186,7 @@ BoxCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.0859375}
+    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.091796875}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 1, y: 1}
     newSize: {x: 30, y: 1}
@@ -329,7 +325,7 @@ BoxCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.0859375}
+    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.091796875}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 1, y: 1}
     newSize: {x: 30, y: 1}
@@ -468,7 +464,7 @@ BoxCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.0859375}
+    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.091796875}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 1, y: 1}
     newSize: {x: 30, y: 1}
@@ -607,7 +603,7 @@ BoxCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.0859375}
+    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.091796875}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 1, y: 1}
     newSize: {x: 1, y: 7}
@@ -777,7 +773,7 @@ BoxCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.0859375}
+    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.091796875}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 1, y: 1}
     newSize: {x: 1, y: 7}
@@ -916,7 +912,7 @@ BoxCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.0859375}
+    border: {x: 0.09375, y: 0.09375, z: 0.08984375, w: 0.091796875}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 1, y: 1}
     newSize: {x: 30, y: 1}

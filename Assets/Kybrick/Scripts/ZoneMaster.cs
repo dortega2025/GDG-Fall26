@@ -1,3 +1,4 @@
+using Mono.Cecil.Cil;
 using NUnit.Framework;
 using System.Collections.Generic;
 using System.Linq;
@@ -30,136 +31,127 @@ public class ZoneMaster : MonoBehaviour
     
     public void Awake()
     {
-    for (int i = 0; i <= ZoneNumber; i += 1)
+        LoadOrder.Add(StartRoom);
+    for (int i = 0; i < ZoneNumber; i += 1)
     {
+            RoomCode Hold = null;
             if (Prefabs.Any<GameObject>())
             {
-                RNG = Random.Range(0, Prefabs.Count - 1);
+                RNG = Random.Range(0, Prefabs.Count-1);
                 RoomPrefab = Prefabs[RNG];
-                Room = RoomPrefab.GetComponent<RoomCode>();
+                 Hold = RoomPrefab.GetComponent<RoomCode>();
+                
             }
-            if (!Blacklist.Contains(Room.Zone) && !Room.BossRoom && !Room.TranHall)//Checks if it is not a tran hall and not a boss room and not in the blacklist
+            if (!Blacklist.Contains(Hold.Zone) && !Hold.BossRoom && !Hold.TranHall)//Checks if it is not a tran hall and not a boss room and not in the blacklist
             {
-                Blacklist.Add(Room.Zone);
+                Blacklist.Add(Hold.Zone);
                 LoadOrder.Add(RoomPrefab);
                 Prefabs.Remove(RoomPrefab);
+                Room = Hold;
                 Debug.Log(RoomPrefab.name + "Was added to list at position" + LoadOrder.Count);
-
+             
                 BossCheck();
-
-
-                Culling();
-            }          
+                //Culling();
+            }
+            else
+            {
+                i -= 1;
+            }       
             }
         }
     public void BossCheck()
     {
-        for (int b = 0; b <= Prefabs.Count-1; b += 1)//add the boss room
-        {
-            if (Prefabs.Any<GameObject>())
-            {
+        foreach (GameObject room in Prefabs)//add the boss room
+        { 
                 Debug.Log("ActiveBoss Loop");
-                GameObject BossRoom = Prefabs[b];
+                GameObject BossRoom = room;
                 RoomCode BossCode = BossRoom.GetComponent<RoomCode>();
                 if (BossCode.Zone == Room.Zone && BossCode.BossRoom)
                 {
-                    LoadOrder.Add(Prefabs[b]);
+                    LoadOrder.Add(room);
                     LoadOrder.Add(Transition);
                     Debug.Log(BossRoom.name + "Was added to list at position" + LoadOrder.Count);
-                    b = Prefabs.Count;
                 }
-            }
         }
     }
     public void Culling()
     {
-        
-
-        for (int e = 0; e <= Prefabs.Count-1; e += 1)//Culls the blacklisted prefabs
+        for(int o = 0; o < Prefabs.Count; o += 1)
         {
-            if (Prefabs.Any<GameObject>())
+            GameObject CheckRoom = Prefabs[o];
+            RoomCode CheckCode = CheckRoom.GetComponent<RoomCode>();
+            if (Blacklist.Contains(CheckCode.Zone))
             {
-                GameObject CheckRoom = Prefabs[e];
-                RoomCode CheckCode = CheckRoom.GetComponent<RoomCode>();
-                if (Blacklist.Contains(CheckCode.Zone))
-                {
-                    Debug.Log(CheckRoom.name + "Was Removed from Prefabs");
-                    Prefabs.Remove(Prefabs[e]);
-                }
+                Debug.Log(CheckRoom.name + "Was Removed from Prefabs");
+                Prefabs.Remove(Prefabs[o]);
             }
         }
     }
 
     public void Start()
     {
-        //Compacted Manual setting of the StartHall and the First Room.
-        GameObject Build = LoadOrder[0];
-        GameObject Begin = Instantiate(StartRoom);
-        Begin.transform.position = new Vector2(0, 0);
-        RoomCode Code = Begin.GetComponent<RoomCode>();
-        GameObject Spawn = Code.EndRoom;
-        Instantiate(Build);
-        Build.transform.position = Spawn.transform.position;
-        LoadOrder.RemoveAt(0);//remove so we can go down the build list.
-        //Next BossRoom;
-        Code = Build.GetComponent<RoomCode>();// get the last rooms code
-        Build = LoadOrder[0];// get the next room
-        Spawn = Code.EndRoom;
-        Instantiate(Build);
-        Build.transform.position = Spawn.transform.position;
-        LoadOrder.RemoveAt(0);
-        //Next TransitionHall.
-        Code = Build.GetComponent<RoomCode>();
-        Build = LoadOrder[0];
-        Spawn = Code.EndRoom;
-
-        Instantiate(Build);
-        Build.transform.position = Spawn.transform.position;
-        LoadOrder.RemoveAt(0);
-
-        Code = Build.GetComponent<RoomCode>();
-        PlayerCheck = Code.PlayerCheck;
-        PlayerCheckCode = PlayerCheck.GetComponent<TriggerBoss>();
-
-        RoomPrefab = LoadOrder[0];
-        Room = RoomPrefab.GetComponent<RoomCode>();
-
-    }
-    public void Update()
-    {
-        if (LoadOrder.Any<GameObject>() == false)
+        GameObject Build;
+        RoomCode Code=null;
+        for( int u = 0; u < 5; u += 1)
         {
-            Destroy(gameObject);
-        }
-        //So we can reference the exact build made in this update
-        GameObject Build = RoomPrefab;
-        RoomCode Code = Room;
-        GameObject Spawn = Code.EndRoom;
-        //
-
-        if (PlayerCheckCode.activated == true)
-        {
-            for (int i = 0; i < 3; i += 1)// first is next room, then boss, then tranHall
+            if (LoadOrder.Count >0) 
             {
-                //Create The Saved prefab
-                Instantiate(Build);
-                Build.transform.position = Spawn.transform.position;//Move it to the right spot
+                Build = LoadOrder[u];
 
-                LoadOrder.RemoveAt(0);//Remove it from load Order
+                if (u == 0)
+                {
+                    Instantiate(Build);
+                    Build.transform.position = new Vector3(0, 0, 0);
+                }
+                else
+                {
+                    Instantiate(Build);
+                    Build.transform.position = Code.EndRoom.transform.position;
+                }
 
-                //Set New Prefab
-                RoomPrefab = LoadOrder[0];
-                Room = RoomPrefab.GetComponent<RoomCode>();
-
-                //set the holding references
-                Build = RoomPrefab;
-                Code = Room;
-                Spawn = Code.EndRoom;
+                Code = Build.GetComponent<RoomCode>();
+                //LoadOrder.RemoveAt(0);
+                SpawnNextRoom = Code.EndRoom;
 
             }
-
-            PlayerCheck = Code.PlayerCheck;
-            PlayerCheckCode = PlayerCheck.GetComponent<TriggerBoss>();
+           
         }
     }
+    //public void Update()
+    //{
+    //    if (LoadOrder.Any<GameObject>() == false)
+    //    {
+    //        //Destroy(gameObject);
+    //    }
+    //    //So we can reference the exact build made in this update
+    //    GameObject Build = RoomPrefab;
+    //    RoomCode Code = Room;
+    //    GameObject Spawn = Code.EndRoom;
+    //    //
+
+    //    if (PlayerCheckCode!=null&&PlayerCheckCode.activated == true)
+    //    {
+    //        for (int i = 0; i < 3; i += 1)// first is next room, then boss, then tranHall
+    //        {
+    //            //Create The Saved prefab
+    //            Instantiate(Build);
+    //            Build.transform.position = Spawn.transform.position;//Move it to the right spot
+
+    //            LoadOrder.RemoveAt(0);//Remove it from load Order
+
+    //            //Set New Prefab
+    //            RoomPrefab = LoadOrder[0];
+    //            Room = RoomPrefab.GetComponent<RoomCode>();
+
+    //            //set the holding references
+    //            Build = RoomPrefab;
+    //            Code = Room;
+    //            Spawn = Code.EndRoom;
+
+    //        }
+
+    //        PlayerCheck = Code.PlayerCheck;
+    //        PlayerCheckCode = PlayerCheck.GetComponent<TriggerBoss>();
+    //    }
+    //}
 }
