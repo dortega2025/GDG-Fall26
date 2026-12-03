@@ -42,7 +42,6 @@ public class MRoomCreationControl : MonoBehaviour
     
     void Start()
     {
-        if (possibleZones.Length > numberOfZoneOptions) {Debug.Log("Warning!!! More zones exist in possibleZones than zone options arrays exist!!!");}
 
         lastRoomEndpoint = transform.position;
 
@@ -129,6 +128,7 @@ public class MRoomCreationControl : MonoBehaviour
                 transform.position = lastRoomEndpoint + new Vector3(0, 5, 0);
                 MTransHall hallCode = newRoom.transform.Find("TransHallControl").GetComponent<MTransHall>();
                 if (hallCode != null) {hallCode.relatedGameObject = gameObject;}
+                currentRoomIndex--;
             }
         }
     }

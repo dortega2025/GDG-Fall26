@@ -6,16 +6,16 @@ public class MTransHall : MonoBehaviour
     [SerializeField] public GameObject roomCreator;
     [SerializeField] public GameObject relatedGameObject;
 
-    void Start()
-    {
-    }
 
     void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            MRoomCreationControl control = relatedGameObject.GetComponent<MRoomCreationControl>();
+
+            NewLevelCreator control = relatedGameObject.GetComponent<NewLevelCreator>();
             if (control == null) {return;}
+
+            control.PlayNextZoneMusic();
 
             control.DestroyLastZone();
             control.BuildNextZone();

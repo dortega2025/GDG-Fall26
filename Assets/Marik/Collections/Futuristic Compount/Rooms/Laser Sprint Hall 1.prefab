@@ -379,6 +379,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3bb08714d368cb43c9aa2df2111eb3ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MRoomCode
+  myZone: 1
+  myType: 0
   roomEndPointObj: {fileID: 7716759985745531694}
   forceSpawnThisRoomNext: {fileID: 0}
   roomExistanceValue: 1
