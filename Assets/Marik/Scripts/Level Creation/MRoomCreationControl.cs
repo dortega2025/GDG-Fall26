@@ -4,6 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Rendering;
 using System.Collections.Generic;
+using UnityEngine.UIElements;
 
 public class MRoomCreationControl : MonoBehaviour
 {
@@ -14,6 +15,7 @@ public class MRoomCreationControl : MonoBehaviour
     [SerializeField] GameObject[] zone3Options;
     [SerializeField] GameObject[] zone4Options;
     [SerializeField] GameObject[] zone5Options;
+    [SerializeField] int numberOfZoneOptions; //Please number of arrays between this and the above header
 
     [Header("Other Rooms")]
     [SerializeField] GameObject[] startRooms; //Put in same order as zones list
@@ -22,9 +24,9 @@ public class MRoomCreationControl : MonoBehaviour
     [SerializeField] GameObject[] endRooms; //Put in same order as zones list
 
     [Header("Game Options")]
+    [SerializeField] bool uniqueRoomsSpawnsOnly;
     [SerializeField] int zonesPerGame;
     [SerializeField] int roomsPerZone;
-    [SerializeField] GameObject playerPrefab;
 
     [Header("Debug Shown Info")]
     [SerializeField] string[] chosenZones;
@@ -36,20 +38,18 @@ public class MRoomCreationControl : MonoBehaviour
 
     ///
     private GameObject[][] zOptionsAll;
+
     
     void Start()
     {
-        if (playerPrefab != null)
-        {
-            Instantiate(playerPrefab, transform.position + new Vector3(2, 1, 0), transform.rotation);
-        }
+        if (possibleZones.Length > numberOfZoneOptions) {Debug.Log("Warning!!! More zones exist in possibleZones than zone options arrays exist!!!");}
 
         lastRoomEndpoint = transform.position;
 
         currentRoomIndex = 0;
 
-        BuildzOptionsAll();
-        chosenZones = RandomizeStringArray(possibleZones);
+        BuildOptionsAllNestedArray();
+        chosenZones = RandomizeArray(possibleZones);
         for(int roomIndex = 0; roomIndex < zonesPerGame; roomIndex++)
         {
             int zoneIndex = FindIndexInArray(chosenZones[roomIndex], possibleZones);
@@ -57,33 +57,57 @@ public class MRoomCreationControl : MonoBehaviour
 
             if (roomIndex == 0)
             {
-                roomOrder.Add(startRooms[zoneIndex]); //Put start room here
+                try {roomOrder.Add(startRooms[zoneIndex]);}
+                catch {roomOrder.Add(startRooms[0]);}
                 roomType.Add("Start");
             }
 
             float usedRoomSpace = 0;
-            GameObject[] possibleRooms = RandomizeGameObjectArray(relatedRoomsArray);
-            int arrayLength = relatedRoomsArray.Length;
+            List<GameObject> possibleRooms = ArrayToList(RandomizeArray(relatedRoomsArray));
+
+            GameObject[] backUpRoomsArray = new GameObject[possibleRooms.Count];
+            possibleRooms.CopyTo(backUpRoomsArray, 0);
+
             while (usedRoomSpace < roomsPerZone)
             {
-                int chosenRoomIndex = UnityEngine.Random.Range(0, arrayLength);
-                GameObject chosenRoom = possibleRooms[chosenRoomIndex];
-                roomOrder.Add(chosenRoom);
-                roomType.Add("Standered");
-                usedRoomSpace += chosenRoom.GetComponent<MRoomCode>().roomExistanceValue;
+                int posRoomsNum = possibleRooms.Count;
+                try
+                {
+                    int chosenRoomIndex;
+                    GameObject chosenRoom;
+                    if (posRoomsNum > 0)
+                    {
+                        chosenRoomIndex = UnityEngine.Random.Range(0, posRoomsNum);
+                        chosenRoom = possibleRooms[chosenRoomIndex];
+                        if (uniqueRoomsSpawnsOnly) {possibleRooms.RemoveAt(chosenRoomIndex);}
+                    }
+                    else
+                    {
+                        chosenRoomIndex = UnityEngine.Random.Range(0, backUpRoomsArray.Length);
+                        chosenRoom = backUpRoomsArray[chosenRoomIndex];
+                        Debug.Log("Backup room generation array accesed!!!");
+                    }
+
+                    roomOrder.Add(chosenRoom);
+                    roomType.Add("Standered");
+                    usedRoomSpace += chosenRoom.GetComponent<MRoomCode>().roomExistanceValue;
+                }
+                catch{Debug.Log("Something wierd happend when choosing room order. :/ \n It should be fine though.");}
             }
 
             //Adds final rooms of a Zone
             roomOrder.Add(bossRooms[zoneIndex]);
             roomType.Add("Boss");
 
-            roomOrder.Add(transHalls[zoneIndex]);
+            try {roomOrder.Add(transHalls[zoneIndex]);}
+            catch {roomOrder.Add(transHalls[0]);}
             roomType.Add("Transhall");
 
             if (roomIndex == zoneIndex - 1)
             {
                 //Adds finalrooms
-                roomOrder.Add(endRooms[zoneIndex]);
+                try {roomOrder.Add(endRooms[zoneIndex]);}
+                catch {roomOrder.Add(endRooms[0]);}
                 roomType.Add("Final");
             }
         }
@@ -117,9 +141,10 @@ public class MRoomCreationControl : MonoBehaviour
         }
     }
 
-    private void BuildzOptionsAll()
+    private void BuildOptionsAllNestedArray()
     {
-        zOptionsAll = new GameObject[5][];
+        zOptionsAll = new GameObject[numberOfZoneOptions][];
+    
         zOptionsAll[0] = zone1Options;
         zOptionsAll[1] = zone2Options;
         zOptionsAll[2] = zone3Options;
@@ -139,7 +164,9 @@ public class MRoomCreationControl : MonoBehaviour
         return -1;
     }
 
-    private GameObject[] RandomizeGameObjectArray(GameObject[] inputArray)
+    ////Arrays
+    ///Randomization
+    private GameObject[] RandomizeArray(GameObject[] inputArray)
     {
         int arrLength = inputArray.Length;
         GameObject[] tempArray = new GameObject[arrLength];
@@ -155,7 +182,7 @@ public class MRoomCreationControl : MonoBehaviour
         return tempArray;
     }
 
-    private string[] RandomizeStringArray(string[] inputArray)
+    private string[] RandomizeArray(string[] inputArray)
     {
         int arrLength = inputArray.Length;
         string[] tempArray = new string[arrLength];
@@ -176,4 +203,15 @@ public class MRoomCreationControl : MonoBehaviour
         }
         return outputArray;
     }
+    ///Other
+    private List<GameObject> ArrayToList(GameObject[] inputArr)
+    {
+        List<GameObject> newList = new List<GameObject>();
+        foreach (GameObject obj in inputArr)
+        {
+            newList.Add(obj);
+        }
+        return newList;
+    }
+
 }

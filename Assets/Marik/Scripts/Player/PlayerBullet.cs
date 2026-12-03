@@ -7,13 +7,15 @@ public class PlayerBulletBase : MonoBehaviour
 {
     [Header("Affected by Gun")]
     [SerializeField] public float damage;
-    [SerializeField] public float DeffenceShred;
-    [SerializeField] public float DeffenceIgnore;
+    [SerializeField] public float defenceShred;
+    [SerializeField] public float defenceIgnore;
     [SerializeField] public int pierce;
     [SerializeField] public float bulletLifetime;
 
-    [Header("What to Collide With")]
+    [Header("Collision")]
     [SerializeField] public List<string> tagsLayersCollisionNames;
+    [SerializeField] public List<string> tagsLayersIgnorCollisionNames;
+    [SerializeField] public bool ignoredCollisionsTakePierce;
 
     //[Header("Debug")]
 
@@ -29,8 +31,10 @@ public class PlayerBulletBase : MonoBehaviour
 
     public void DefaultCollision(GameObject collision, string tag = null, string layer = null)
     {
-        if (tag == null) {tag = collision.tag;}
-        if (layer == null) {layer = LayerMask.LayerToName(collision.layer);}
+        tag ??= collision.tag;
+        layer ??= LayerMask.LayerToName(collision.layer);
+
+        bool slatedForDestroy = false;
 
         if (layer == "Enemies") {pierce--;}
 
@@ -38,11 +42,24 @@ public class PlayerBulletBase : MonoBehaviour
         {
             if (tagsLayersCollisionNames[i] == tag || tagsLayersCollisionNames[i] == layer)
             {
-                Destroy(gameObject);
+                slatedForDestroy = true;
             }
         }
 
-        if (pierce < 0)  {Destroy(gameObject);}
+        if (slatedForDestroy)
+        {
+            for(int i = 0; i < tagsLayersIgnorCollisionNames.Count; i++)
+            {
+                if (tagsLayersIgnorCollisionNames[i] == tag || tagsLayersIgnorCollisionNames[i] == layer)
+                {
+                    slatedForDestroy = false;
+                    if (ignoredCollisionsTakePierce) pierce--;
+                    break;
+                }
+            }
+        }
+
+        if (pierce < 0 || slatedForDestroy)  {Destroy(gameObject);}
     }
     ///Collision End
 

@@ -686,7 +686,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnPlayer
   body: {fileID: 3748201763427155550, guid: e67d6b25b744167b2bb75e9ea2d712f2, type: 3}
-  weapon: {fileID: 9035910451466825687, guid: c5dba03f4b8e38196afbdf684f7b411d, type: 3}
+  weapon: {fileID: 4601841396139667317, guid: 718025e87f9e7e1b38fb15fc05fb1ac8, type: 3}
   camera: {fileID: 23556765571908925, guid: f8d38dabaf56048e8a01e1990af2dfda, type: 3}
   cameraControl: {fileID: 3656206763394012223, guid: ba2584a8f1a8b3b3f85cce6d56a0eb34, type: 3}
   dontMakeCamera: 0
@@ -868,6 +868,66 @@ PrefabInstance:
     - target: {fileID: 3535337313104576530, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
       propertyPath: m_Name
       value: Zone Creator
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: roomsPerZone
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: zonesPerGame
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: numberOfZoneOptions
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: startRooms.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: transHalls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: zone2Options.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: possibleZones.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'startRooms.Array.data[1]'
+      value: 
+      objectReference: {fileID: 7090713554042017021, guid: 3e19c6641b7a196b9ba0bc0ce7873772, type: 3}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'transHalls.Array.data[1]'
+      value: 
+      objectReference: {fileID: 9033793077060708600, guid: 822d647018e7d168fafd80013fab11f2, type: 3}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'zone2Options.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1107392679223911489, guid: c37bd3b607b1b9b60a9687df693320b2, type: 3}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'zone2Options.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1327049476853774509, guid: 2a12ccbdf91286447942d5628ef9424d, type: 3}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'zone2Options.Array.data[2]'
+      value: 
+      objectReference: {fileID: 3759047409936387654, guid: 0ff62eaa19a7d7f078b34db0fa18f4f4, type: 3}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'zone2Options.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2597216826097114968, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'zone2Options.Array.data[4]'
+      value: 
+      objectReference: {fileID: 7196269677229528195, guid: 204aed30688b5a89fbbe861268b71931, type: 3}
+    - target: {fileID: 7199359655649691593, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
+      propertyPath: 'possibleZones.Array.data[1]'
+      value: FT Compound
       objectReference: {fileID: 0}
     - target: {fileID: 7834122200136054721, guid: af68456a1b04f1923bb0ef6ecbe0b104, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1610,6 +1670,67 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StartButton
   Collection: {fileID: 697741551}
+--- !u!1001 &2087967626
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.083424
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.126254
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2412484646278132742, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597216826097114968, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_Name
+      value: ClimbRoom1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597216826097114968, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
 --- !u!1001 &1555580511748755638
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1742,3 +1863,4 @@ SceneRoots:
   - {fileID: 2020958774}
   - {fileID: 1490761716}
   - {fileID: 1117574277}
+  - {fileID: 2087967626}

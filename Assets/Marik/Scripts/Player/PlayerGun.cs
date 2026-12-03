@@ -7,14 +7,21 @@ public class PlayerGunBase : MonoBehaviour
 {
     //Important!!
     //Gun should point upwards at default
+
+    //Guide: https://docs.google.com/document/d/1phKQT8YC70EpQBkctQ7btM0lRPukaOGIJX_25H9u4Lw/edit?usp=sharing
     [SerializeField] public bool isPreview;
 
+    [Header("General Damage")]
+    [SerializeField] public float standeredAttackDamage;
+    [SerializeField] public float standeredDefenceShred;
+    [SerializeField] public float standeredDefenceIgnore;
+
     [Header("General")]
-    [SerializeField] public int maxAmmo; // -10 means infinite
+    [SerializeField] public int maxAmmo; // 0 or less means infite ammo, it is autoamicaly set to -10, which represent infinite ammo. 
     [SerializeField] public float standeredBulletLifetime;
     [SerializeField] public float standeredBulletSpread;
     [SerializeField] public float standeredAttackCooldown;
-    [SerializeField] public int standeredPierce;
+    [SerializeField] public int standeredPierce; //0 pierce means its first collision destroy's the bullet
     [SerializeField] public float standeredVelocity;
     [SerializeField] public GameObject bulletPrefab;
     [SerializeField] public GameObject weoponObj;
@@ -23,15 +30,11 @@ public class PlayerGunBase : MonoBehaviour
     [SerializeField] public GameObject reloadAnimation;
     [SerializeField] public GameObject ammoUIPrefab;
     [SerializeField] public Vector3 UiSpawnLoc;
+    [Header("No Touch")]
     public Canvas UIObject;
     public GameObject ammoUI;
 
-    [Header("General Damage")]
-    [SerializeField] public float standeredAttackDamage;
-    [SerializeField] public float standeredDeffenceShred;
-    [SerializeField] public float standeredDeffenceIgnore;
-
-    [Header("General Positoning")]
+    [Header("General Positioning")]
     [SerializeField] public GameObject standeredAttackOutput;
 
     [Header("General Sound")]
@@ -48,8 +51,11 @@ public class PlayerGunBase : MonoBehaviour
     public Sprite defaultGunSprite;
 
     private Camera camera;
+
     void Awake()
     {
+        if (maxAmmo <= 0) maxAmmo = -10;
+
         parentControl = transform.GetComponentInParent<PlayerBase>();
         sprRen = weoponObj.GetComponent<SpriteRenderer>();
         defaultGunSprite = sprRen.sprite;
@@ -100,8 +106,8 @@ public class PlayerGunBase : MonoBehaviour
         if (bulletTypeD != null)
         {
             bulletTypeD.damage = standeredAttackDamage;
-            bulletTypeD.DeffenceShred = standeredDeffenceShred;
-            bulletTypeD.DeffenceIgnore = standeredDeffenceShred;
+            bulletTypeD.defenceShred = standeredDefenceShred;
+            bulletTypeD.defenceIgnore = standeredDefenceIgnore;
             bulletTypeD.pierce = standeredPierce;
             bulletTypeD.bulletLifetime = standeredBulletLifetime;
             return;

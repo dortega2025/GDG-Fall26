@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Unity.Mathematics;
 using UnityEngine;
 
@@ -76,6 +77,7 @@ public class Lancer_Boss : MonoBehaviour
     //Other
     private float spawnY;
     private enemyTakeDamage mydamageScr;
+    private List<GameObject> spawnedBulletsSFX;
 
     void Start()
     {
@@ -94,6 +96,9 @@ public class Lancer_Boss : MonoBehaviour
 
     void FixedUpdate()
     {
+        while (spawnedBulletsSFX[0] == null) {spawnedBulletsSFX.RemoveAt(0);}
+        while (spawnedBulletsSFX.Count > 6) {Destroy(spawnedBulletsSFX[0]); spawnedBulletsSFX.RemoveAt(0);}
+
         psudoPlayerPos = player.transform.position + new Vector3(15, 5, 0);
         ControlSheildingArrays();
 
@@ -330,12 +335,11 @@ public class Lancer_Boss : MonoBehaviour
     
     private void FireLesserCannon(GameObject projectile, float speed)
     {
-        Instantiate(LesserCannonGenFireSound);
+        spawnedBulletsSFX.Add(Instantiate(LesserCannonGenFireSound, transform.position, transform.rotation));
         GameObject newProjectile = Instantiate(projectile, lesserCannon.transform.position, lesserCannon.transform.rotation * quaternion.Euler(0, 0, 90));
         Vector3 r1 = lesserCannon.transform.rotation * Vector3.left ;
         Vector2 r2 = new Vector2(r1.x, r1.y).normalized*speed;
         newProjectile.GetComponent<Rigidbody2D>().AddForce(r2, ForceMode2D.Impulse);
-        
     }
     
 

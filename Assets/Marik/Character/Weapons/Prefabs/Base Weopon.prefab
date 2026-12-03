@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5066825330525493146}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Bullet Spawn
   m_TagString: Untagged
   m_Icon: {fileID: 2488908585195742037, guid: 0000000000000000d000000000000000, type: 0}
@@ -43,11 +43,11 @@ GameObject:
   - component: {fileID: 6209794005098393352}
   - component: {fileID: 3171185001324861935}
   - component: {fileID: 4278814467227458141}
-  - component: {fileID: 4946798554014673609}
-  m_Layer: 3
+  - component: {fileID: 4283587458241744963}
+  m_Layer: 0
   m_Name: Base Weopon
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 6519382022992737161, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -358,7 +358,7 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!114 &4946798554014673609
+--- !u!114 &4283587458241744963
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -367,30 +367,30 @@ MonoBehaviour:
   m_GameObject: {fileID: 4601841396139667317}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6586e2c9076429fb291d1122d3c0bb05, type: 3}
+  m_Script: {fileID: 11500000, guid: d0b95d155c24dd840817186ceada377f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerGunBase
+  m_EditorClassIdentifier: Assembly-CSharp::DefaultWeapon
   isPreview: 0
+  standeredAttackDamage: 10
+  standeredDefenceShred: 1
+  standeredDefenceIgnore: 0
   maxAmmo: -10
-  standeredBulletLifetime: 100
-  standeredBulletSpread: 5
+  standeredBulletLifetime: 200
+  standeredBulletSpread: 2
   standeredAttackCooldown: 10
   standeredPierce: 0
-  standeredVelocity: 15
-  bulletPrefab: {fileID: 8220428460132870070, guid: f8b195544d5e9aab3ba1634aff1841df, type: 3}
+  standeredVelocity: 10
+  bulletPrefab: {fileID: 4942126067903412051, guid: c66a5398e8ee3a697a551a4c6bdf6f48, type: 3}
   weoponObj: {fileID: 7754195145422649274}
   reloadAnimation: {fileID: 0}
   ammoUIPrefab: {fileID: 0}
   UiSpawnLoc: {x: 0, y: 0, z: 0}
   UIObject: {fileID: 0}
   ammoUI: {fileID: 0}
-  standeredAttackDamage: 10
-  standeredDeffenceShred: 1
-  standeredDeffenceIgnore: 0
   standeredAttackOutput: {fileID: 3690165472000663717}
-  standeredFireSFX: {fileID: 6209794005098393352}
-  standeredaltFireSFX: {fileID: 3171185001324861935}
-  standeredReloadSFX: {fileID: 4278814467227458141}
+  standeredFireSFX: {fileID: 0}
+  standeredaltFireSFX: {fileID: 0}
+  standeredReloadSFX: {fileID: 0}
   currAmmo: 0
   timeTillAction: 0
   adjAngle: 0
@@ -407,7 +407,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5284808691546124736}
   - component: {fileID: 3850382282961414969}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Gun
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -464,6 +464,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gunlance
   isPreview: 0
+  standeredAttackDamage: 18
+  standeredDefenceShred: 2
+  standeredDefenceIgnore: 2
   maxAmmo: 6
   standeredBulletLifetime: 0
   standeredBulletSpread: 0
@@ -477,9 +480,6 @@ MonoBehaviour:
   UiSpawnLoc: {x: 0, y: 600, z: 0}
   UIObject: {fileID: 0}
   ammoUI: {fileID: 0}
-  standeredAttackDamage: 18
-  standeredDeffenceShred: 2
-  standeredDeffenceIgnore: 1
   standeredAttackOutput: {fileID: 706815016625941153}
   standeredFireSFX: {fileID: 8532339826891925776}
   standeredaltFireSFX: {fileID: 312797844779475763}
