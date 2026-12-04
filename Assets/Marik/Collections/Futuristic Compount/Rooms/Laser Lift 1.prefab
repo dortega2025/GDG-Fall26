@@ -261,7 +261,7 @@ GameObject:
   m_Layer: 0
   m_Name: Laser Lift 1
   m_TagString: Untagged
-  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_Icon: {fileID: 419385456094870383, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -299,6 +299,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3bb08714d368cb43c9aa2df2111eb3ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MRoomCode
+  myZone: 1
+  myType: 0
   roomEndPointObj: {fileID: 537349421419010486}
   forceSpawnThisRoomNext: {fileID: 0}
   roomExistanceValue: 1

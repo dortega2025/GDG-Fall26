@@ -57,7 +57,7 @@ public class enemyTakeDamage : MonoBehaviour
 
             if (OnHitSound != null)
             {
-                Instantiate(OnHitSound);
+                Instantiate(OnHitSound, transform.position, transform.rotation);
             }
 
             timeToVincibility = invinciblityTime;
@@ -89,7 +89,7 @@ public class enemyTakeDamage : MonoBehaviour
         {
             if (OnInvincibilityHitSound != null)
             {
-                Instantiate(OnInvincibilityHitSound);
+                Instantiate(OnInvincibilityHitSound, transform.position, transform.rotation);
             }
         }
     }
@@ -112,16 +112,13 @@ public class enemyTakeDamage : MonoBehaviour
 
     void DoDamagePrep(GameObject damageSource)
     {
-        if (damage == -1)
-            {
-            BulletsKybrick bulletKDamage = damageSource.GetComponent<BulletsKybrick>();
-            Bullet Bullet = damageSource.GetComponent<Bullet>();
-            PlayerBulletBase bulletGen= damageSource.GetComponent<PlayerBulletBase>();;
-            
-            if (bulletGen != null) {damage = bulletGen.damage; defenceShred = bulletGen.DeffenceShred; defenceIgnore = bulletGen.DeffenceIgnore;}
-            //else if (bulletKDamage != null) {damage = PlayerInputKybrick.Atk;}
-            else if (Bullet != null) {damage = Bullet.damage;}
-        }
+        BulletsKybrick bulletKDamage = damageSource.GetComponent<BulletsKybrick>();
+        Bullet Bullet = damageSource.GetComponent<Bullet>();
+        PlayerBulletBase bulletGen= damageSource.GetComponent<PlayerBulletBase>();;
+        
+        if (bulletGen != null) {damage = bulletGen.damage; defenceShred = bulletGen.defenceShred; defenceIgnore = bulletGen.defenceIgnore;}
+        //else if (bulletKDamage != null) {damage = PlayerInputKybrick.Atk;}
+        else if (Bullet != null) {damage = Bullet.damage;}
         TakeDamage(damage, defenceShred, defenceIgnore);
     }
 

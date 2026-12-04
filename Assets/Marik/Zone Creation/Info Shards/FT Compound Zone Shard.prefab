@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3677765655776621343
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 675321990661808442}
+  - component: {fileID: 2441615220725840307}
+  m_Layer: 0
+  m_Name: FT Compound Zone Shard
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &675321990661808442
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3677765655776621343}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -16.02208, y: -197.48903, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2441615220725840307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3677765655776621343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 917ab06383d2fcc64b8e18f582b1da94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZoneInfoShard
+  myZone: 1
+  zoneMusic: []
+  standeredRooms:
+  - {fileID: 2597216826097114968, guid: 10357f8c63af6bc7695e7ddcdfd11051, type: 3}
+  - {fileID: 7196269677229528195, guid: 204aed30688b5a89fbbe861268b71931, type: 3}
+  - {fileID: 3759047409936387654, guid: 0ff62eaa19a7d7f078b34db0fa18f4f4, type: 3}
+  - {fileID: 1327049476853774509, guid: 2a12ccbdf91286447942d5628ef9424d, type: 3}
+  - {fileID: 1107392679223911489, guid: c37bd3b607b1b9b60a9687df693320b2, type: 3}
+  specialRooms:
+  - {fileID: 5904148544587175650, guid: f163f61450544b84b886c0977f2872cd, type: 3}
+  - {fileID: 9033793077060708600, guid: 822d647018e7d168fafd80013fab11f2, type: 3}
+  - {fileID: 7090713554042017021, guid: 3e19c6641b7a196b9ba0bc0ce7873772, type: 3}
