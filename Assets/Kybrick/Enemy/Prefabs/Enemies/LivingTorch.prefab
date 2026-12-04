@@ -193,7 +193,7 @@ MonoBehaviour:
   HSprite: {fileID: 21300000, guid: bfba2f386c2794c4895a37e5703bc047, type: 3}
   Awake: 0
   AAtk: 10
-  ADef: 1
+  ADef: 0
   AAggroRange: 12
   ASpd: 7.5
   AAgro: 0

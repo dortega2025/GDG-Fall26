@@ -160,5 +160,5 @@ public class PlayerGunBase : MonoBehaviour
 
     public virtual void Reload() {}
 
-    public virtual void HoldFire(){}
+    public virtual void HoldFire(bool Holding){}
 }

@@ -94,6 +94,6 @@ public class Gunlance : PlayerGunBase
         }
     }
 
-    public override void HoldFire() {}
+    public override void HoldFire(bool Holding) {}
 
 }

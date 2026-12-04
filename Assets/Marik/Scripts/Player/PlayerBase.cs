@@ -73,7 +73,6 @@ public class PlayerBase : MonoBehaviour
 
     void FixedUpdate()
     {
-        StanderedFireHeld();
 
         // Stop normal movement physics if the player is currently dashing
         if (isDashing) return;
@@ -221,6 +220,7 @@ public class PlayerBase : MonoBehaviour
         if (context.performed) {
             playerGunScript.Fire();
             standeredFireHeld = true;
+            StanderedFireHeld();
         }
         if (context.canceled) {standeredFireHeld = false;}
     }
@@ -243,13 +243,11 @@ public class PlayerBase : MonoBehaviour
 
     public void StanderedFireHeld()
     {
-        if (standeredFireHeld)
-        {
-            playerGunScript.HoldFire();
-        }
+        playerGunScript.HoldFire(standeredFireHeld);
+        Debug.Log("Player Is Holding");
     }
-    
-    
+
+
     ///Other
     public void InintMovePause()
     {
