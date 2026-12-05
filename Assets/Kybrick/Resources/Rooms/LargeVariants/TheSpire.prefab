@@ -40,6 +40,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6361274230128963855}
+  - component: {fileID: 234675189316028071}
   m_Layer: 0
   m_Name: TheSpire
   m_TagString: Untagged
@@ -138,6 +139,23 @@ Transform:
   - {fileID: 1032520023946213522}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &234675189316028071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5520638303000150500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bb08714d368cb43c9aa2df2111eb3ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MRoomCode
+  myZone: 2
+  myType: 0
+  roomEndPointObj: {fileID: 1394449209387529625}
+  forceSpawnThisRoomNext: {fileID: 0}
+  roomExistanceValue: 1
 --- !u!1001 &14317146609976708
 PrefabInstance:
   m_ObjectHideFlags: 0

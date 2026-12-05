@@ -29,12 +29,13 @@ public class LivingTorch : MonoBehaviour
 
     void Start()
     {
-        Player = GameObject.Find("Player ");
+        Player = GameObject.Find("Player");
         PlayerI = Player.GetComponent<PlayerInput>();
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
         Awake = false;
         Sprites.sprite = HSprite;
+        
     }
 
     void Update()

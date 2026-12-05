@@ -50,7 +50,7 @@ public class GraveMagician : MonoBehaviour
         TopRestingPos = new Vector3(0, -0.036F, 0);
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
-        Player = GameObject.Find("Player ");
+        Player = GameObject.Find("Player");
         PlayerI = Player.GetComponent<PlayerInput>();
     }
 

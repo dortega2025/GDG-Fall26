@@ -25,7 +25,7 @@ public class CursedSword : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Player = GameObject.Find("Player ");
+        Player = GameObject.Find("Player");
         PlayerI = Player.GetComponent<PlayerInput> ();
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();

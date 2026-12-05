@@ -42,6 +42,7 @@ public class NewLevelCreator : MonoBehaviour
     [SerializeField] private Dictionary<Zones, GameObject> endRoomsDict;
     [SerializeField] private Dictionary<Zones, GameObject> transHallsDict;
     [SerializeField] private Dictionary<Zones, AudioClip> zonesMusic;
+    private bool needInitialBuild = true;
 
     
     void Start()
@@ -139,7 +140,23 @@ public class NewLevelCreator : MonoBehaviour
             }
         }
         zoneAudioSourceScript.NextTrackStartNow(zonesMusic[chosenZones[0]]);
-        BuildNextZone();     
+    }
+
+    private void FirstConstruct()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        if (player != null)
+        {
+            player.name = "Player";
+            BuildNextZone(); 
+            needInitialBuild = false;
+        }
+          
+    }
+
+    void Update()
+    {
+        if (needInitialBuild) FirstConstruct();
     }
 
     Dictionary<Zones, List<GameObject>> CompileRoomsListToDict(List<GameObject> roomsList)

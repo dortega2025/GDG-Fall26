@@ -119,54 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &445411
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 445413}
-  - component: {fileID: 445412}
-  m_Layer: 0
-  m_Name: Shard
-  m_TagString: Untagged
-  m_Icon: {fileID: 419385456094870383, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &445412
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 445411}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 917ab06383d2fcc64b8e18f582b1da94, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ZoneInfoShard
-  myZone: 1
-  zoneMusic: {fileID: 0}
-  standeredRooms: []
-  specialRooms: []
---- !u!4 &445413
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 445411}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 37.41523, y: -294.4011, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &123900085
 GameObject:
   m_ObjectHideFlags: 0
@@ -182,7 +134,7 @@ GameObject:
   m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &123900086
 Transform:
   m_ObjectHideFlags: 0
@@ -878,55 +830,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4507682374243384534, guid: 58b59742b30694932ba153afc785fcd4, type: 3}
   m_PrefabInstance: {fileID: 587079098}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &661157023
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 661157025}
-  - component: {fileID: 661157024}
-  m_Layer: 0
-  m_Name: Room Ex
-  m_TagString: Untagged
-  m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &661157024
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 661157023}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3bb08714d368cb43c9aa2df2111eb3ba, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MRoomCode
-  myZone: 1
-  myType: 0
-  roomEndPointObj: {fileID: 0}
-  forceSpawnThisRoomNext: {fileID: 0}
-  roomExistanceValue: 1
---- !u!4 &661157025
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 661157023}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 41, y: -291, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &681092738
 GameObject:
   m_ObjectHideFlags: 0
@@ -1101,7 +1004,7 @@ MonoBehaviour:
   cameraControl: {fileID: 3656206763394012223, guid: ba2584a8f1a8b3b3f85cce6d56a0eb34, type: 3}
   dontMakeCamera: 0
   dontConnectPlayerToCamera: 0
-  useCharSelcInfoAnyway: 1
+  useCharSelcInfoAnyway: 0
 --- !u!4 &1117574277
 Transform:
   m_ObjectHideFlags: 0
@@ -1947,6 +1850,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6921603020742067156, guid: 05f0ce1e1b1ea48c8801486ab8adde85, type: 3}
+      propertyPath: possibleZones.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6921603020742067156, guid: 05f0ce1e1b1ea48c8801486ab8adde85, type: 3}
+      propertyPath: 'possibleZones.Array.data[0]'
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6921603020742067156, guid: 05f0ce1e1b1ea48c8801486ab8adde85, type: 3}
+      propertyPath: 'possibleZones.Array.data[1]'
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6921603020742067156, guid: 05f0ce1e1b1ea48c8801486ab8adde85, type: 3}
+      propertyPath: zoneInfoShardObjs.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6921603020742067156, guid: 05f0ce1e1b1ea48c8801486ab8adde85, type: 3}
+      propertyPath: 'zoneInfoShardObjs.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2001165433755406329, guid: 868d1a678da1100b9a2142d1ba2121d0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1960,6 +1883,4 @@ SceneRoots:
   - {fileID: 2020958774}
   - {fileID: 6366314283062881414}
   - {fileID: 1117574277}
-  - {fileID: 661157025}
-  - {fileID: 445413}
   - {fileID: 123900086}

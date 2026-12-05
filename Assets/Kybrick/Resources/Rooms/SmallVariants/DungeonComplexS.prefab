@@ -562,6 +562,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5817027497609572897}
   - component: {fileID: 5505548786555535912}
+  - component: {fileID: 5312666713336383928}
   m_Layer: 0
   m_Name: DungeonComplexS
   m_TagString: Untagged
@@ -606,6 +607,23 @@ MonoBehaviour:
   PlayerCheck: {fileID: 1830183520238049612, guid: 73221b94fc77fc34a8e2e873aaaf2471, type: 3}
   BossRoom: 0
   TranHall: 0
+--- !u!114 &5312666713336383928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2774285860089267865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bb08714d368cb43c9aa2df2111eb3ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MRoomCode
+  myZone: 2
+  myType: 0
+  roomEndPointObj: {fileID: 3064994733921188288}
+  forceSpawnThisRoomNext: {fileID: 0}
+  roomExistanceValue: 1
 --- !u!1 &3422368568029903091
 GameObject:
   m_ObjectHideFlags: 0

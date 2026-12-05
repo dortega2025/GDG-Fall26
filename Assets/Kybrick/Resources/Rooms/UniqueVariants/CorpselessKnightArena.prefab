@@ -227,6 +227,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3884389545610586578}
   - component: {fileID: 4224117580517667180}
+  - component: {fileID: 1352568699205312806}
   m_Layer: 0
   m_Name: CorpselessKnightArena
   m_TagString: Untagged
@@ -270,6 +271,23 @@ MonoBehaviour:
   PlayerCheck: {fileID: 1830183520238049612, guid: 73221b94fc77fc34a8e2e873aaaf2471, type: 3}
   BossRoom: 1
   TranHall: 0
+--- !u!114 &1352568699205312806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2954656482882631551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bb08714d368cb43c9aa2df2111eb3ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MRoomCode
+  myZone: 2
+  myType: 2
+  roomEndPointObj: {fileID: 5816643408661829307}
+  forceSpawnThisRoomNext: {fileID: 0}
+  roomExistanceValue: 1
 --- !u!1 &4109638445387287401
 GameObject:
   m_ObjectHideFlags: 0
@@ -813,7 +831,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayer
-      value: -3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayerID
@@ -1963,7 +1981,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayer
-      value: -3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7652232617046969372, guid: c4c415f8ddb14d14ab298dd352c5d33e, type: 3}
       propertyPath: m_SortingLayerID

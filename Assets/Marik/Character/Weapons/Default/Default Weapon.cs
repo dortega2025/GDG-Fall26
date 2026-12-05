@@ -21,6 +21,6 @@ public class DefaultWeapon : PlayerGunBase
 
     public override void HoldFire(bool Holding)
     {
-        Fire();
+        if (Holding )Fire();
     }
 }
