@@ -1,4 +1,6 @@
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerOptionsButton : MonoBehaviour
 {
@@ -8,6 +10,11 @@ public class PlayerOptionsButton : MonoBehaviour
     [SerializeField] private CharacterSelectionInfo infoObj;
     [SerializeField] private GameObject statsDisplayControl;
     [SerializeField] private AudioSource selectedSFX;
+    [Header("Name Display")]
+    [SerializeField] private GameObject GunNameDisplayObj;
+    [SerializeField] private GameObject BodyNameDisplayObj;
+    [SerializeField] private TMP_Text GunNameDisplay;
+    [SerializeField] private TMP_Text BodyNameDisplay;
 
     [Header("Stats")]
     [SerializeField] private string myName;
@@ -37,10 +44,15 @@ public class PlayerOptionsButton : MonoBehaviour
 
         Debug.Log(infoObj.GetChosen()[0]);
         Debug.Log(infoObj.GetChosen()[1]);
+
+        if (myType == Type.Body) {BodyNameDisplay.text = myName;}
+        if (myType == Type.Gun) {GunNameDisplay.text = myName;}
     }
 
     void Start()
     {
+        GunNameDisplay = GunNameDisplayObj.GetComponent<TMP_Text>();
+        BodyNameDisplay = BodyNameDisplayObj.GetComponent<TMP_Text>();
         statsDisplayControlS = statsDisplayControl.GetComponent<StatIndicatorControl>();
     }
 

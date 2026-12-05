@@ -167,7 +167,7 @@ public class NewLevelCreator : MonoBehaviour
         {
             MRoomCode script = obj.GetComponent<MRoomCode>();
             Zones currZone = script.myZone;
-            if (script.myType != RoomTypes.Standered) {Debug.Log("Warning!!! Non-standered room type in standered rooms loading!!!");}
+            if (script.myType == RoomTypes.Standered) {Debug.Log("Warning!!! Standered room type in non-standered rooms loading!!!");}
 
             tmpDict[currZone] = obj;
         }
@@ -184,18 +184,28 @@ public class NewLevelCreator : MonoBehaviour
             lastRoomEndpoint = newRoom.GetComponent<MRoomCode>().roomEndPointObj.transform.position;
             currentlyActiveRooms.Add(newRoom);
             currentRoomIndex++;
+
             if (lastBuiltRoomType == RoomTypes.TransHall)
             {
                 transform.position = lastRoomEndpoint + new Vector3(0, 5, 0);
                 MTransHall hallCode = newRoom.transform.Find("TransHallControl").GetComponent<MTransHall>();
                 if (hallCode != null) {hallCode.relatedGameObject = gameObject;}
             }
+
+            if (lastBuiltRoomType == RoomTypes.End)
+            {
+                FindAnyObjectByType<TimeKeepEx>().GetComponent<TimeKeepEx>().pauseTime = true;
+            }
         }
     }
 
     public void PlayNextZoneMusic()
     {
-        zoneAudioSourceScript.NextTrackStart(zonesMusic[roomOrder[currentRoomIndex+1].GetComponent<MRoomCode>().myZone]);
+        try
+        {
+            zoneAudioSourceScript.NextTrackStart(zonesMusic[roomOrder[currentRoomIndex+1].GetComponent<MRoomCode>().myZone]);
+        }
+        catch{}
     }
 
     public void DestroyLastZone()

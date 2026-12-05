@@ -5,13 +5,13 @@ using UnityEngine;
 
 public class SpawnPlayer : MonoBehaviour
 {
-    [SerializeField] GameObject body;
-    [SerializeField] GameObject weapon;
-    [SerializeField] GameObject camera;
-    [SerializeField] GameObject cameraControl;
-    [SerializeField] bool dontMakeCamera;
-    [SerializeField] bool dontConnectPlayerToCamera;
-    [SerializeField] bool useCharSelcInfoAnyway;
+    [SerializeField] private GameObject body;
+    [SerializeField] private GameObject weapon;
+    [SerializeField] private GameObject camera;
+    [SerializeField] private GameObject cameraControl;
+    [SerializeField] private bool dontMakeCamera;
+    [SerializeField] private bool dontConnectPlayerToCamera;
+    [SerializeField] private bool useCharSelcInfoAnyway;
 
     void Awake()
     {
@@ -20,7 +20,7 @@ public class SpawnPlayer : MonoBehaviour
         if (!dontMakeCamera)
         {
             cameraObj = Instantiate(camera);
-            cameraControlObj =Instantiate(cameraControl);
+            cameraControlObj = Instantiate(cameraControl);
         } 
 
         GameObject player = null;

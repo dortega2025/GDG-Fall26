@@ -81,6 +81,8 @@ public class Lancer_Boss : MonoBehaviour
 
     void Start()
     {
+        spawnedBulletsSFX = new List<GameObject>();
+
         mydamageScr = GetComponent<enemyTakeDamage>();
         mydamageScr.ignoreDamage = true;
         FindPlayer();
@@ -96,7 +98,7 @@ public class Lancer_Boss : MonoBehaviour
 
     void FixedUpdate()
     {
-        while (spawnedBulletsSFX[0] == null) {spawnedBulletsSFX.RemoveAt(0);}
+        while (spawnedBulletsSFX.Count > 0 && spawnedBulletsSFX[0] == null) {spawnedBulletsSFX.RemoveAt(0);}
         while (spawnedBulletsSFX.Count > 6) {Destroy(spawnedBulletsSFX[0]); spawnedBulletsSFX.RemoveAt(0);}
 
         psudoPlayerPos = player.transform.position + new Vector3(15, 5, 0);

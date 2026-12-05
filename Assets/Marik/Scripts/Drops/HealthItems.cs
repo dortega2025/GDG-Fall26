@@ -16,7 +16,7 @@ public class HealthItem : MonoBehaviour
             Health health = healthLogic.GetComponent<Health>();
             if (usePercentage)
             {
-                Debug.Log("Percent health restore is TODO");
+                health.TakeDamage(-(health.maxHealth/100)*heathValue);
             }
             else
             {

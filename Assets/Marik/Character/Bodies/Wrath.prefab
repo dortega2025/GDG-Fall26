@@ -134,8 +134,9 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   maxHealth: 150
-  defence: 2.5
+  defence: 2
   health: {fileID: 0}
+  moveInput: {x: 0, y: 0}
 --- !u!50 &5932138664360639940
 Rigidbody2D:
   serializedVersion: 5

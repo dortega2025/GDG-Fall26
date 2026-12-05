@@ -376,8 +376,8 @@ MonoBehaviour:
   standeredDefenceIgnore: 0
   maxAmmo: -10
   standeredBulletLifetime: 200
-  standeredBulletSpread: 2
-  standeredAttackCooldown: 10
+  standeredBulletSpread: 5
+  standeredAttackCooldown: 15
   standeredPierce: 0
   standeredVelocity: 10
   bulletPrefab: {fileID: 4942126067903412051, guid: c66a5398e8ee3a697a551a4c6bdf6f48, type: 3}

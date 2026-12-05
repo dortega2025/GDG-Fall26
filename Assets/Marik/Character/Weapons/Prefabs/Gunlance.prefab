@@ -464,9 +464,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gunlance
   isPreview: 0
-  standeredAttackDamage: 18
-  standeredDefenceShred: 2
-  standeredDefenceIgnore: 2
+  standeredAttackDamage: 25
+  standeredDefenceShred: 1.5
+  standeredDefenceIgnore: 3
   maxAmmo: 6
   standeredBulletLifetime: 0
   standeredBulletSpread: 0

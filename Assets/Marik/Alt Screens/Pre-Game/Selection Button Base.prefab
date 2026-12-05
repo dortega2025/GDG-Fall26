@@ -149,17 +149,22 @@ MonoBehaviour:
   refrenceObj: {fileID: 9035910451466825687, guid: c5dba03f4b8e38196afbdf684f7b411d, type: 3}
   myType: 1
   infoObj: {fileID: 0}
-  statsDisplay: {fileID: 0}
+  statsDisplayControl: {fileID: 0}
   selectedSFX: {fileID: -744936937412467313}
+  GunNameDisplayObj: {fileID: 0}
+  BodyNameDisplayObj: {fileID: 0}
+  GunNameDisplay: {fileID: 0}
+  BodyNameDisplay: {fileID: 0}
   myName: 
   health: 5
   defence: 5
   speed: 5
   dash: 5
   damage: 5
-  defenceCrush: 5
+  pierce: 1
   ammo: 5
   fireRate: 5
+  statsDisplayControlS: {fileID: 0}
 --- !u!82 &-744936937412467313
 AudioSource:
   m_ObjectHideFlags: 0
@@ -173,8 +178,8 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 823faf9e3b197d00f9e1395cbecf51e7, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
-  m_Pitch: 1
+  m_Volume: 0.85
+  m_Pitch: 0.9
   Loop: 0
   Mute: 0
   Spatialize: 0

@@ -21,7 +21,7 @@ public class TimeKeepEx : MonoBehaviour
 
     void Start()
     {
-        resetTime();
+        ResetTime();
     }
 
     // Update is called once per frame
@@ -56,7 +56,7 @@ public class TimeKeepEx : MonoBehaviour
         Milliseconds = totalMilliSecondsPassed - Seconds*1000;
         
     }
-    public void resetTime()
+    public void ResetTime()
     {
         totalMilliSecondsPassed = 0;
         millisecondCountOffest = Time.time;

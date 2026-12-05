@@ -671,8 +671,8 @@ MonoBehaviour:
   healthDrop: {fileID: 5200537650991176820, guid: 315dd6e19b0ff9d16809197f115aa258, type: 3}
   healthGainByPercent: 0
   minHealthDrop: 5
-  maxHealthDrop: 25
-  chanceToDropHealth: 70
+  maxHealthDrop: 10
+  chanceToDropHealth: 25
   instantDestroy: 0
   onlyDropOneItem: 0
 --- !u!1 &9114318571549067756

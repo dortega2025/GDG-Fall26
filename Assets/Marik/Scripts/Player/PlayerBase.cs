@@ -294,6 +294,8 @@ public class PlayerBase : MonoBehaviour
     {
         GameObject healthObj = GameObject.Find("HealthLogic");
         Health healthScr = healthObj.GetComponent<Health>();
-        Debug.Log("UpdateHealthNotFinished");
+        healthScr.maxHealth = maxHealth;
+        healthScr.Def = defence;
+        healthScr.UpdateHeathCap();
     }
 }
