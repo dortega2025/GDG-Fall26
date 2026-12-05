@@ -19,7 +19,7 @@ public class DefaultWeapon : PlayerGunBase
 
     public override void Reload() {}
 
-    public override void HoldFire()
+    public override void HoldFire(bool Holding)
     {
         Fire();
     }
