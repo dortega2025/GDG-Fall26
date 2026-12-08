@@ -10,7 +10,7 @@ public class Spikes : MonoBehaviour
     public void Start()
     {
         HealthLogic = GameObject.Find("HealthLogic");
-        Player = GameObject.Find("Player ");
+        Player = GameObject.Find("Player");
         health = HealthLogic.GetComponent<Health>();
     }
     public void OnCollisionEnter2D(Collision2D collision)

@@ -73,7 +73,7 @@ public class PlayerBase : MonoBehaviour
 
     void FixedUpdate()
     {
-        StanderedFireHeld();
+        StanderedFireHeldUpdate();
         // Stop normal movement physics if the player is currently dashing
         if (isDashing) return;
 
@@ -195,12 +195,22 @@ public class PlayerBase : MonoBehaviour
 
     private void TurnCheck()
     {
-        if (lastFacingDirection > 0 && !IsFacingRight) Turn();
-        else if (lastFacingDirection < 0 && IsFacingRight) Turn();
+        if (lastFacingDirection > 0 && !IsFacingRight) IsFacingRight = true;
+        else if (lastFacingDirection < 0 && IsFacingRight) IsFacingRight = false;
+
+        if (IsFacingRight)
+        {
+            sprRen.flipX = false;
+        }
+        else
+        {
+            sprRen.flipX = true;
+        }
     }
 
     private void Turn()
     {
+        return;
         if (IsFacingRight)
         {
             sprRen.flipX = false;
@@ -240,7 +250,7 @@ public class PlayerBase : MonoBehaviour
         }
     }
 
-    public void StanderedFireHeld()
+    public void StanderedFireHeldUpdate()
     {
         playerGunScript.HoldFire(standeredFireHeld);
         if (standeredFireHeld) Debug.Log("Player Is Holding");

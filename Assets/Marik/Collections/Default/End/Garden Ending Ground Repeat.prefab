@@ -1,0 +1,1800 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &869606823958091741
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7197364831724011122}
+  - component: {fileID: 7416517715296377198}
+  - component: {fileID: 2366647418006913230}
+  - component: {fileID: 3893624389481223855}
+  - component: {fileID: 2904030167413630739}
+  - component: {fileID: 526923249407072304}
+  - component: {fileID: 3777580803728482028}
+  m_Layer: 6
+  m_Name: FireworkSpawn (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7197364831724011122
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869606823958091741}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 10, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7416517715296377198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869606823958091741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &2366647418006913230
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869606823958091741}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &3893624389481223855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869606823958091741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &2904030167413630739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869606823958091741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &526923249407072304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869606823958091741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &3777580803728482028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869606823958091741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &1108968948032771435
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 495712573713567198}
+  - component: {fileID: 854882602280693487}
+  - component: {fileID: 507383516589760796}
+  - component: {fileID: 2691323725189275074}
+  - component: {fileID: 4280747024696943587}
+  - component: {fileID: 913896106973097083}
+  - component: {fileID: 5356357961029245444}
+  m_Layer: 6
+  m_Name: FireworkSpawn (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &495712573713567198
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108968948032771435}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -30, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &854882602280693487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108968948032771435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &507383516589760796
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108968948032771435}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &2691323725189275074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108968948032771435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &4280747024696943587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108968948032771435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &913896106973097083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108968948032771435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &5356357961029245444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108968948032771435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &1328942855496817264
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2968159315865385654}
+  - component: {fileID: 7121947126308116189}
+  - component: {fileID: 6741004900142834864}
+  - component: {fileID: 3053315527860883049}
+  - component: {fileID: 2299383231414405528}
+  - component: {fileID: 528636103657303308}
+  - component: {fileID: 6439733651357832161}
+  m_Layer: 6
+  m_Name: FireworkSpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2968159315865385654
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328942855496817264}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7121947126308116189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328942855496817264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &6741004900142834864
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328942855496817264}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &3053315527860883049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328942855496817264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &2299383231414405528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328942855496817264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &528636103657303308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328942855496817264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &6439733651357832161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328942855496817264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &1744630985597666153
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8740775684845537601}
+  - component: {fileID: 1580052378442582939}
+  - component: {fileID: 6161590992938703020}
+  - component: {fileID: 8229244813162454588}
+  - component: {fileID: 4075912655223267403}
+  - component: {fileID: 4693132361522755371}
+  - component: {fileID: 1126754770167779449}
+  m_Layer: 6
+  m_Name: FireworkSpawn (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8740775684845537601
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744630985597666153}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -10, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1580052378442582939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744630985597666153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &6161590992938703020
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744630985597666153}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &8229244813162454588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744630985597666153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &4075912655223267403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744630985597666153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &4693132361522755371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744630985597666153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &1126754770167779449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744630985597666153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &3423576408577483490
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 656669940942607010}
+  - component: {fileID: 4382521981035762127}
+  - component: {fileID: 5018887092793785260}
+  - component: {fileID: 6001497693913532594}
+  - component: {fileID: 4582037537188712323}
+  - component: {fileID: 8875572849207428406}
+  - component: {fileID: 3540846062726713613}
+  m_Layer: 6
+  m_Name: FireworkSpawn (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &656669940942607010
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3423576408577483490}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -20, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4382521981035762127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3423576408577483490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &5018887092793785260
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3423576408577483490}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &6001497693913532594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3423576408577483490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &4582037537188712323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3423576408577483490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &8875572849207428406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3423576408577483490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &3540846062726713613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3423576408577483490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &5315729523377051722
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4903192244239388023}
+  - component: {fileID: 5543615275274113319}
+  - component: {fileID: 3399309445665691657}
+  - component: {fileID: 6328598241767128130}
+  - component: {fileID: 2417106863354016708}
+  - component: {fileID: 3002310097697584126}
+  - component: {fileID: 3007339528240787407}
+  m_Layer: 6
+  m_Name: FireworkSpawn (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4903192244239388023
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5315729523377051722}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 30, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5543615275274113319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5315729523377051722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &3399309445665691657
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5315729523377051722}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &6328598241767128130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5315729523377051722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &2417106863354016708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5315729523377051722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &3002310097697584126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5315729523377051722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &3007339528240787407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5315729523377051722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &6719060023505016160
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6225818742860609208}
+  - component: {fileID: 473989940152932017}
+  - component: {fileID: 4287786801907892126}
+  - component: {fileID: 2916092015975794904}
+  - component: {fileID: 2203847874009229361}
+  - component: {fileID: 5221976207035790973}
+  - component: {fileID: 1842058441426409122}
+  m_Layer: 6
+  m_Name: FireworkSpawn (9)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6225818742860609208
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719060023505016160}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -40, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &473989940152932017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719060023505016160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &4287786801907892126
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719060023505016160}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &2916092015975794904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719060023505016160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &2203847874009229361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719060023505016160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &5221976207035790973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719060023505016160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &1842058441426409122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719060023505016160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &6884140631607063356
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9119984405354244948}
+  - component: {fileID: 2498229971686290902}
+  - component: {fileID: 3960966810303857811}
+  - component: {fileID: 7617595369078677433}
+  - component: {fileID: 7675032651168435081}
+  - component: {fileID: 7587756909639592029}
+  - component: {fileID: 8359125284864089682}
+  m_Layer: 6
+  m_Name: FireworkSpawn (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9119984405354244948
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6884140631607063356}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 40, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2498229971686290902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6884140631607063356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &3960966810303857811
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6884140631607063356}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &7617595369078677433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6884140631607063356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &7675032651168435081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6884140631607063356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &7587756909639592029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6884140631607063356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &8359125284864089682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6884140631607063356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &7169517308951514532
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3761968820753930798}
+  - component: {fileID: 7725851757053354258}
+  - component: {fileID: 4882765055299518926}
+  - component: {fileID: 4490411766002273988}
+  - component: {fileID: 5852859406116146442}
+  - component: {fileID: 3271209083198322492}
+  - component: {fileID: 2100965432093537085}
+  m_Layer: 6
+  m_Name: FireworkSpawn (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3761968820753930798
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169517308951514532}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 50, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7725851757053354258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169517308951514532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &4882765055299518926
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169517308951514532}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &4490411766002273988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169517308951514532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &5852859406116146442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169517308951514532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &3271209083198322492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169517308951514532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &2100965432093537085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169517308951514532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 
+--- !u!1 &7550735703599861455
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2760844540742616607}
+  - component: {fileID: 6284530364500083854}
+  - component: {fileID: 8156301316317678162}
+  - component: {fileID: 5737267518027071587}
+  m_Layer: 6
+  m_Name: Garden Ending Ground Repeat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2760844540742616607
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7550735703599861455}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 17.4, y: -58, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2968159315865385654}
+  - {fileID: 3761968820753930798}
+  - {fileID: 9119984405354244948}
+  - {fileID: 4903192244239388023}
+  - {fileID: 5393016968510685737}
+  - {fileID: 7197364831724011122}
+  - {fileID: 8740775684845537601}
+  - {fileID: 656669940942607010}
+  - {fileID: 495712573713567198}
+  - {fileID: 6225818742860609208}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &6284530364500083854
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7550735703599861455}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 074e754ca9f47d4b3991e33f712b725a, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 2
+  m_Size: {x: 100, y: 15}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!61 &8156301316317678162
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7550735703599861455}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.17969894, y: 6.6137314}
+  m_SpriteTilingProperty:
+    border: {x: 0.39, y: 0, z: 0.63, w: 1.8}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 5.12, y: 5.12}
+    newSize: {x: 100, y: 15}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 2
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 100.19958, y: 1.3553619}
+  m_EdgeRadius: 0
+--- !u!114 &5737267518027071587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7550735703599861455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dfb447c5e94532b0852bd6ab8d2c640, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroySelfWhenFarFromPlayer
+  maxDist: 200
+  hold: 0
+  useDistToLiftHold: 0
+  minDist: 0
+  forceDestroy: 0
+  stopOnLoopDone: 0
+--- !u!1 &8455027650306235719
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5393016968510685737}
+  - component: {fileID: 4970918480887798840}
+  - component: {fileID: 26176946763976547}
+  - component: {fileID: 6792128723551618288}
+  - component: {fileID: 3829068995537057752}
+  - component: {fileID: 9087696809501406215}
+  - component: {fileID: 8327184620368066468}
+  m_Layer: 6
+  m_Name: FireworkSpawn (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5393016968510685737
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8455027650306235719}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2760844540742616607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4970918480887798840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8455027650306235719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 10, y: 0, z: 0}
+  prefabName: 
+--- !u!61 &26176946763976547
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8455027650306235719}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.1169939, y: 5.021263}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1882153, y: 11.042526}
+  m_EdgeRadius: 0
+--- !u!114 &6792128723551618288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8455027650306235719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 20, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &3829068995537057752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8455027650306235719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 30, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &9087696809501406215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8455027650306235719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: 0, y: 0, z: 0}
+  prefabName: 
+--- !u!114 &8327184620368066468
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8455027650306235719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2552eef1cbd2bbd429a5c2e25243de60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnTouchSpawn
+  objToSpawns:
+  - {fileID: 7394803105985119217, guid: ffb118dde99cea6e88bbfd0125283635, type: 3}
+  relitiveSpawnLocation: {x: -10, y: 0, z: 0}
+  prefabName: 

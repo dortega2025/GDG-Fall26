@@ -51,9 +51,10 @@ MonoBehaviour:
   shellLoaded: {fileID: 2703365963999868681, guid: a64539c3c0551a1f9a80845d6538b587, type: 3}
   shellSpent: {fileID: 2656554315683123829, guid: a64539c3c0551a1f9a80845d6538b587, type: 3}
   refrenceScript: {fileID: 0}
+  size: {x: 25, y: 55}
   maxAmmo: 0
   currAmmo: 0
-  edgeOffSet: 15
+  edgeOffSet: 20
   distFromEach: 25
   rends: []
   doAutoUpdate: 0

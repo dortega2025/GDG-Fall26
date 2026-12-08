@@ -477,7 +477,7 @@ MonoBehaviour:
   weoponObj: {fileID: 3577929196669859221}
   reloadAnimation: {fileID: 7876842631431943260, guid: 5c9604846b602b1b4aaa2a68a1d706f4, type: 3}
   ammoUIPrefab: {fileID: 8807829274260236236, guid: ccdc87f313f35a14d816b48e6dba56f2, type: 3}
-  UiSpawnLoc: {x: 0, y: 600, z: 0}
+  UiSpawnLoc: {x: 0, y: 550, z: 0}
   UIObject: {fileID: 0}
   ammoUI: {fileID: 0}
   standeredAttackOutput: {fileID: 706815016625941153}

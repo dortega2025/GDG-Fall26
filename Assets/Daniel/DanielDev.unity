@@ -779,6 +779,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BossStart
       objectReference: {fileID: 0}
+    - target: {fileID: 3337268593815569214, guid: 21fc942fb4dca4c99be3144b882442c3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4754462250252656315, guid: 21fc942fb4dca4c99be3144b882442c3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

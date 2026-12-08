@@ -66,7 +66,8 @@ public class Boss : MonoBehaviour
             shotTimer = 1f;
             shotAmount = 6;
         }
-        healthBar.GetComponent<TMP_Text>().text = "Health: " + health;
+        try{healthBar.GetComponent<TMP_Text>().text = "Health: " + health;} catch{};
+        
         timeSinceShot += Time.deltaTime;
         if (timeSinceShot > shotTimer)
         {
@@ -177,6 +178,14 @@ public class Boss : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        health -= collision.gameObject.GetComponent<Bullet>().damage;
+        try
+        {
+            health -= collision.gameObject.GetComponent<Bullet>().damage;
+        }
+        catch
+        {
+            health -= collision.gameObject.GetComponent<PlayerBulletBase>().damage;
+        }
+        
     }
 }

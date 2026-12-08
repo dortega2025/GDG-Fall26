@@ -10,12 +10,13 @@ using System.Data.Common;
 public class NewLevelCreator : MonoBehaviour
 {
     public enum Zones{Default, FT_Compound, Haunted_Dungeon, Devon, Danial}; //Replace your name with your zone's name
-    public enum RoomTypes{Standered, Extra, Boss, Start, TransHall, End, Default};
+    public enum RoomTypes{Standered, Extra, Boss, Start, TransHall, End, Default, ZoneStart};
     [SerializeField] Zones[] possibleZones;
     [Header("Shards")]
     [SerializeField] private GameObject[] zoneInfoShardObjs;
     private List<GameObject> allNormalRooms;
     private List<GameObject> allStartRooms; 
+    private List<GameObject> allZonesStartRooms; 
     private List<GameObject> allTransHalls; 
     private List<GameObject> allBossRooms; 
     private List<GameObject> allEndRooms; 
@@ -41,6 +42,7 @@ public class NewLevelCreator : MonoBehaviour
     [SerializeField] private Dictionary<Zones, GameObject> startRoomsDict;
     [SerializeField] private Dictionary<Zones, GameObject> endRoomsDict;
     [SerializeField] private Dictionary<Zones, GameObject> transHallsDict;
+    [SerializeField] private Dictionary<Zones, GameObject> zoneStartsRoomsDict;
     [SerializeField] private Dictionary<Zones, AudioClip> zonesMusic;
     private bool needInitialBuild = true;
 
@@ -100,6 +102,19 @@ public class NewLevelCreator : MonoBehaviour
                     {
                         chosenRoomIndex = UnityEngine.Random.Range(0, posRoomsNum);
                         chosenRoom = relatedRoomsList[chosenRoomIndex];
+
+                        if (usedRoomSpace == 0)
+                        {
+                            try
+                            {
+                                roomOrder.Add(zoneStartsRoomsDict[currentZone]);
+                                roomType.Add(RoomTypes.ZoneStart);
+                            }
+                            catch
+                            {
+                                Debug.Log("No start rooms for a planned zone.");
+                            }
+                        } 
                         if (uniqueRoomsSpawnsOnly) {relatedRoomsList.RemoveAt(chosenRoomIndex);}
                     }
                     else
@@ -205,7 +220,7 @@ public class NewLevelCreator : MonoBehaviour
             if (lastBuiltRoomType == RoomTypes.TransHall)
             {
                 transform.position = lastRoomEndpoint + new Vector3(0, 5, 0);
-                MTransHall hallCode = newRoom.transform.Find("TransHallControl").GetComponent<MTransHall>();
+                MTransHall hallCode = newRoom.GetComponentInChildren<MTransHall>();
                 if (hallCode != null) {hallCode.relatedGameObject = gameObject;}
             }
 
@@ -222,7 +237,15 @@ public class NewLevelCreator : MonoBehaviour
         {
             zoneAudioSourceScript.NextTrackStart(zonesMusic[roomOrder[currentRoomIndex+1].GetComponent<MRoomCode>().myZone]);
         }
-        catch{}
+        catch
+        {
+            zoneAudioSourceScript.NextTrackStart(null);
+        }
+
+        if (currentRoomIndex == roomOrder.Count() - 1)
+        {
+            zoneAudioSourceScript.Fade();
+        }
     }
 
     public void DestroyLastZone()
@@ -258,6 +281,9 @@ public class NewLevelCreator : MonoBehaviour
                     break;
                     case RoomTypes.TransHall:
                         allTransHalls.Add(obj);
+                    break;
+                    case RoomTypes.ZoneStart:
+                        allZonesStartRooms.Add(obj);
                     break;
                 }
             }

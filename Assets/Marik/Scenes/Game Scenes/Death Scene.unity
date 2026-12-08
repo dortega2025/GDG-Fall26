@@ -387,6 +387,13 @@ MonoBehaviour:
   - Worthless
   - Maybe next time you'll actually try.
   - Collapse is imminent.
+  - Chud
+  - Wasted
+  - 'Your flame has been extinguished. '
+  - 'Your death was quick. Their''s won''t be. '
+  - 'Pathetic '
+  - 'Carted '
+  - 'Pathetic '
 --- !u!1 &1093848976
 GameObject:
   m_ObjectHideFlags: 0

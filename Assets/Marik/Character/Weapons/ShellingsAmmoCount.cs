@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Unity.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
@@ -9,6 +10,7 @@ public class ShellingsAmmoCount : MonoBehaviour
     [SerializeField] private Sprite shellLoaded;
     [SerializeField] private Sprite shellSpent;
     [SerializeField] public PlayerGunBase refrenceScript;
+    [SerializeField] private Vector2 size;
 
     [Header("Numbers")]
     [SerializeField] private int maxAmmo; 
@@ -24,17 +26,23 @@ public class ShellingsAmmoCount : MonoBehaviour
 
     void Start()
     {
+        RectTransform rectTran = GetComponent<RectTransform>();
         maxAmmo = refrenceScript.maxAmmo;
         currAmmo = maxAmmo;
+        rectTran.position = FindAnyObjectByType<PlayerGunBase>().UiSpawnLoc;
 
         float locX = edgeOffSet;
         for(int i = 0; i < maxAmmo; i++)
         {
             GameObject obj = new GameObject("Ammo Obj", typeof(Image));
-            obj.transform.SetParent(gameObject.transform);
-            obj.transform.position = transform.position;
-            obj.transform.position += new Vector3(locX, 0, 0);
-            obj.transform.localScale = new Vector3(.25f, .5f, 0);
+            RectTransform shell = obj.GetComponent<RectTransform>();
+            shell.transform.SetParent(gameObject.transform);
+            shell.transform.localPosition = new Vector3(0,0,0);
+
+            shell.transform.localPosition += new Vector3(locX, 0, 0);
+            shell.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, size.y);
+            shell.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, size.x);
+
             rends.Add(obj.GetComponent<Image>());
             rends[i].sprite = shellLoaded;
             locX += distFromEach;

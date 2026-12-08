@@ -3,9 +3,8 @@ using UnityEngine;
 
 public class MTransHall : MonoBehaviour
 {
-    [SerializeField] public GameObject roomCreator;
+    //[SerializeField] public GameObject roomCreator;
     [SerializeField] public GameObject relatedGameObject;
-
 
     void OnTriggerEnter2D(Collider2D collision)
     {

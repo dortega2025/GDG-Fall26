@@ -88,6 +88,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af4132f9b4d55d1a49912ec7f86162c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadIn1
-  sizeSpeed: 25
+  sizeSpeed: 85
   rotateSpeed: 4
   rect: {fileID: 0}

@@ -73,12 +73,12 @@ public class PlayerGunBase : MonoBehaviour
         }
     }
 
-    void  FixedUpdate()
+    void FixedUpdate()
     {
         GenUpdate();
     }
 
-    public void PointTowardsMouseCurser()
+    public void PointTowardsMouseCurser(float offset = 0)
     {
         Vector3 mousePos = new Vector3(Mouse.current.position.x.ReadValue(), Mouse.current.position.y.ReadValue(), 0f);
         mousePos = camera.ScreenToWorldPoint(mousePos);
@@ -86,7 +86,7 @@ public class PlayerGunBase : MonoBehaviour
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90;
         angle = Mathf.Repeat(angle, 360);
         angle -= transform.rotation.z;
-        transform.eulerAngles = new Vector3(0, 0, angle);
+        transform.eulerAngles = new Vector3(0, 0, angle + offset);
     }
 
     public bool IsFreeToAction(int ammo, float time)
@@ -121,9 +121,9 @@ public class PlayerGunBase : MonoBehaviour
         return new Vector2(r1.x, r1.y);
     }
     
-    public void FlipWeoponXIfNeeded()
+    public void FlipWeoponXIfNeeded(float offset = 0)
     {
-        adjAngle = transform.eulerAngles.z + 180;
+        adjAngle = transform.eulerAngles.z + 180 + offset;
         if (adjAngle > 360 &&  adjAngle < 538)
         {
             sprRen.flipX = false;
@@ -137,7 +137,6 @@ public class PlayerGunBase : MonoBehaviour
     public void PrepairAmmoUI(bool autoUpdate = true)
     {
         ammoUI = Instantiate(ammoUIPrefab, UIObject.transform);
-        ammoUI.transform.position = UiSpawnLoc;
         ammoUI.GetComponent<ShellingsAmmoCount>().refrenceScript = GetComponent<PlayerGunBase>();
         ammoUI.GetComponent<ShellingsAmmoCount>().doAutoUpdate = autoUpdate;
     }

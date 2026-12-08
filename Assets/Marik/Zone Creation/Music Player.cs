@@ -1,14 +1,19 @@
+using System.Security;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class MusicPlayer : MonoBehaviour
 {
     private AudioSource[] audioSources;
-    private bool isTransitioning;
-    private int currPlayer;
-    private int nextPlayer;
     private GameObject Player;
+    
+    [Header("Debug")]
+    [SerializeField] private bool isTransitioning;
+    [SerializeField] private bool fade = false;
+    [SerializeField] private int currPlayer;
+    [SerializeField] private int nextPlayer;
 
-    void Start()
+    void Awake()
     {
         Player = GameObject.FindGameObjectWithTag("Player");
         currPlayer = 0;
@@ -27,6 +32,19 @@ public class MusicPlayer : MonoBehaviour
                 isTransitioning = false; 
                 audioSources[currPlayer].Pause();
                 audioSources[currPlayer].volume = 1;
+                ShiftPlayers();
+            }
+        }
+
+        if (fade)
+        {
+            if (audioSources[currPlayer].volume > 0)
+            {
+                audioSources[currPlayer].volume -= .01f;
+            }
+            else
+            {
+                fade = false;
             }
         }
     }
@@ -46,6 +64,19 @@ public class MusicPlayer : MonoBehaviour
         audioSources[nextPlayer].clip = newTrack;
         audioSources[nextPlayer].Play();
         ShiftPlayers();
+    }
+
+    public void MuteNow()
+    {
+        foreach(AudioSource source in audioSources)
+        {
+            source.Pause();
+        }
+    }
+
+    public void Fade()
+    {
+        fade = true;
     }
     private void ShiftPlayers()
     {

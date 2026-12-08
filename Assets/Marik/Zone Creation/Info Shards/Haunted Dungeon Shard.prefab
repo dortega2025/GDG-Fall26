@@ -52,4 +52,3 @@ MonoBehaviour:
   - {fileID: 2774285860089267865, guid: 9af631d2a9dae7a4fb3a1d84c207279f, type: 3}
   specialRooms:
   - {fileID: 2954656482882631551, guid: 0c6603ba7b928c849ba47c54c87dcb0d, type: 3}
-  - {fileID: 5607980768554670395, guid: 80ea4bac21700d34ebae76c032fc3c79, type: 3}
