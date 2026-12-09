@@ -30,8 +30,12 @@ public class SeaWeedWitchBehaviour : MonoBehaviour
     public float DistTolerance;//how close the platform can be before turning around
     private float OldSpd;
 
+    [SerializeReference] private PlayerInput PlayerI;
+
     void Start()
     {
+        GameObject Player = GameObject.Find("Player");
+        PlayerI = Player.GetComponent<PlayerInput> ();
         OldSpd = Speed;
     }
     void Update()
@@ -131,13 +135,26 @@ public class SeaWeedWitchBehaviour : MonoBehaviour
         //insert what happens
         AtkTimer = AtkCoolDwnC;
     }
-    public void TakeDamage(int DMG)
+    // public void TakeDamage(float DMG)
+    // {
+    //     Hp -= DMG;
+    //     if (Hp <= 0)
+    //     {
+    //         Destroy(Door);
+    //         Destroy(Self);
+    //     }
+    // }
+
+    public void OnTriggerEnter2D(Collider2D collision)
     {
-        Hp -= DMG;
-        if (Hp <= 0)
+        if (collision.gameObject.CompareTag("PBullet"))
         {
-            Destroy(Door);
-            Destroy(Self);
+            Hp -= (PlayerI.Atk / 10);
+            if (Hp <= 0)
+            {
+                Destroy(Door);
+                Destroy(gameObject);
+            }
         }
     }
     ////////

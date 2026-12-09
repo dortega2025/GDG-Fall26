@@ -36,7 +36,10 @@ public class PlayerBulletBase : MonoBehaviour
 
         bool slatedForDestroy = false;
 
-        if (layer == "Enemies") {pierce--;}
+        if (layer == "Enemies") 
+        {
+            pierce--;
+        }
 
         for(int i = 0; i < tagsLayersCollisionNames.Count; i++)
         {

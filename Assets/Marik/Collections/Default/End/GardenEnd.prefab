@@ -47,3 +47,4 @@ MonoBehaviour:
   endingMessage: {fileID: 7519542859182841875, guid: 19de82e971960e503b58e9af11e33db1, type: 3}
   endingMessageReal: {fileID: 0}
   scrollSpeed: 5
+  endMusic: {fileID: 8300000, guid: c74c17500da15e021ba5f1eab00e3e49, type: 3}

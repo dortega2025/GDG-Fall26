@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneInfoShard
   myZone: 4
-  zoneMusic: {fileID: 0}
+  zoneMusic: {fileID: 8300000, guid: b85c7cdcbeab0fd82aff4f5909f845ea, type: 3}
   standeredRooms:
   - {fileID: 1148538216019217551, guid: 36f2d95fbabdd4234b1bdfca15335579, type: 3}
   specialRooms:

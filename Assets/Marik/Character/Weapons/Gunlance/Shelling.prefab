@@ -254,11 +254,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalShelling
   damage: 0
-  DeffenceShred: 0
-  DeffenceIgnore: 0
+  defenceShred: 0
+  defenceIgnore: 0
   pierce: 0
   bulletLifetime: 0
   tagsLayersCollisionNames: []
+  tagsLayersIgnorCollisionNames: []
+  ignoredCollisionsTakePierce: 0
   explotionPartDelay: 1
   explotionLocations:
   - {fileID: 6968236499415824665}
@@ -278,7 +280,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6968236499415824665}
-  m_BodyType: 2
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0

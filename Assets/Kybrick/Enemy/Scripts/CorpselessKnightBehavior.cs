@@ -102,7 +102,7 @@ public class CorpselessKnightBehavior : MonoBehaviour
         HeadWaitingTime = HeadWaitingMax;
         HeadAtkTimer = 5;
         ChestChestAtkTimer = 10;
-        Player = GameObject.Find("Player ");//finds KYBRICK's player specifically
+        Player = GameObject.Find("Player");//finds KYBRICK's player specifically
         PlayerI = Player.GetComponent<PlayerInput>();//gets the input system from the player
     }
     public void Update()

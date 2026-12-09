@@ -45,10 +45,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneInfoShard
   myZone: 2
-  zoneMusic: {fileID: 0}
+  zoneMusic: {fileID: 8300000, guid: 218c74a2512b1823c8f1b8c8b7b3e4fe, type: 3}
   standeredRooms:
   - {fileID: 5520638303000150500, guid: d227954015e35ae428662da15c6f19d9, type: 3}
   - {fileID: 5624609949546876408, guid: ee54b6bd089adf745bfe0712f1dfda7a, type: 3}
   - {fileID: 2774285860089267865, guid: 9af631d2a9dae7a4fb3a1d84c207279f, type: 3}
+  - {fileID: 4667534561116573245, guid: 9e3e51656f27908429a6ce8fb5bf24b8, type: 3}
   specialRooms:
   - {fileID: 2954656482882631551, guid: 0c6603ba7b928c849ba47c54c87dcb0d, type: 3}
+  - {fileID: 8778682092785722398, guid: 202a9cdb91c633940a80cb173b70c08b, type: 3}

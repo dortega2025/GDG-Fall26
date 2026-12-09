@@ -36,7 +36,7 @@ public class StartFromSelectButton : MonoBehaviour
     {
         Instantiate(loadScreenIn, UIObject.transform);
         if (clickedWorked != null) {clickedWorked.Play();}
-        countDown = 40;
+        countDown = 52;
     }
 
     private void Fail()

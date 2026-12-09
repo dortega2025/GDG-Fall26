@@ -80,6 +80,10 @@ public class PlayerGunBase : MonoBehaviour
                 PrepairAmmoUI();
             }
         }
+
+        //Temp
+        PlayerInput i = player.AddComponent<PlayerInput>();
+        i.Atk = standeredAttackDamage;
     }
 
     void FixedUpdate()
