@@ -22,8 +22,7 @@ public class DefaultWeapon : PlayerGunBase
     void FixedUpdate()
     {
         //FlipWeoponXIfNeeded();
-        PointTowardsMouseCurser();
-        if (timeTillAction > 0) {timeTillAction--;}
+        GenUpdate();
     }
 
     public override void AltFire() {}

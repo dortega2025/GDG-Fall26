@@ -65,6 +65,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "RotateFire",
+                    "type": "Value",
+                    "id": "c611d7ad-8c8a-448e-b823-41f9bfa6f964",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -147,8 +157,30 @@
                 },
                 {
                     "name": "",
+                    "id": "6403b986-10fd-40a2-b665-6f70f5b4c936",
+                    "path": "<Gamepad>/rightStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RotateFire",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "d437ca0e-cad0-46ae-a50b-ede32cb38751",
                     "path": "<Gamepad>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "788c9bc0-ec1d-4636-8a03-9c8bfe54e53e",
+                    "path": "<Gamepad>/leftShoulder",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -170,7 +202,7 @@
                 {
                     "name": "",
                     "id": "c5caffb8-ee42-463b-8ebd-e01207264465",
-                    "path": "<Gamepad>/buttonWest",
+                    "path": "<Gamepad>/rightTrigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -236,7 +268,7 @@
                 {
                     "name": "",
                     "id": "d19ed23c-53fa-4fa2-a9c0-379ddc0669e1",
-                    "path": "<Gamepad>/rightShoulder",
+                    "path": "<Gamepad>/leftTrigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

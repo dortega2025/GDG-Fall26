@@ -2,6 +2,7 @@ using System;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
 
 public class PlayerGunBase : MonoBehaviour
 {
@@ -42,6 +43,9 @@ public class PlayerGunBase : MonoBehaviour
     [SerializeField] public AudioSource standeredaltFireSFX;
     [SerializeField] public AudioSource standeredReloadSFX;
 
+    [Header("Adjustments")]
+    public float joyStickSensitivity;
+
     [Header("No Touch")]
     public int currAmmo;
     public float timeTillAction = 0;
@@ -49,13 +53,18 @@ public class PlayerGunBase : MonoBehaviour
     public SpriteRenderer sprRen;
     public PlayerBase parentControl;
     public Sprite defaultGunSprite;
+    public GameObject player;
+    
+    //
+    public bool aimingByMouseCursor = true;
 
-    private Camera camera;
+    public Camera camera;
 
     void Awake()
     {
         if (maxAmmo <= 0) maxAmmo = -10;
 
+        player = GameObject.FindGameObjectWithTag("Player");
         parentControl = transform.GetComponentInParent<PlayerBase>();
         sprRen = weoponObj.GetComponent<SpriteRenderer>();
         defaultGunSprite = sprRen.sprite;
@@ -78,6 +87,17 @@ public class PlayerGunBase : MonoBehaviour
         GenUpdate();
     }
 
+    public void AimWeapon()
+    {
+        if (Vector2.Distance(Mouse.current.delta.ReadValue(), Vector2.zero) > 1)
+        {
+            aimingByMouseCursor = true;
+        } 
+        
+        if (aimingByMouseCursor) PointTowardsMouseCurser();
+        else PointTowardsRightStick();
+    }
+
     public void PointTowardsMouseCurser(float offset = 0)
     {
         Vector3 mousePos = new Vector3(Mouse.current.position.x.ReadValue(), Mouse.current.position.y.ReadValue(), 0f);
@@ -88,6 +108,18 @@ public class PlayerGunBase : MonoBehaviour
         angle -= transform.rotation.z;
         transform.eulerAngles = new Vector3(0, 0, angle + offset);
     }
+    public void PointTowardsRightStick()
+    {
+        Vector2 dir = parentControl.GetRightJoystickVector();
+        if (Vector2.Distance(dir, Vector2.zero) > joyStickSensitivity)
+        {
+            Vector2 direction = dir;
+            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90;
+            angle = Mathf.Repeat(angle, 360);
+            angle -= transform.rotation.z;
+            transform.eulerAngles = new Vector3(0, 0, angle);
+        }
+    }
 
     public bool IsFreeToAction(int ammo, float time)
     {
@@ -96,7 +128,7 @@ public class PlayerGunBase : MonoBehaviour
 
     public void GenUpdate()
     {
-        PointTowardsMouseCurser();
+        AimWeapon();
         if (timeTillAction > 0) {timeTillAction--;}
     }
 
@@ -160,4 +192,5 @@ public class PlayerGunBase : MonoBehaviour
     public virtual void Reload() {}
 
     public virtual void HoldFire(bool Holding){}
+
 }
