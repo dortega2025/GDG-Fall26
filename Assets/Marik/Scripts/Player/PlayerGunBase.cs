@@ -46,6 +46,9 @@ public class PlayerGunBase : MonoBehaviour
     [Header("Adjustments")]
     public float joyStickSensitivity;
 
+    [Header("Extra")]
+    public bool APITP;
+
     [Header("No Touch")]
     public int currAmmo;
     public float timeTillAction = 0;
@@ -82,8 +85,12 @@ public class PlayerGunBase : MonoBehaviour
         }
 
         //Temp
-        PlayerInput i = player.AddComponent<PlayerInput>();
-        i.Atk = standeredAttackDamage;
+        if (APITP)
+        {
+            PlayerInput i = player.AddComponent<PlayerInput>();
+            i.Atk = standeredAttackDamage;
+        }
+
     }
 
     void FixedUpdate()
