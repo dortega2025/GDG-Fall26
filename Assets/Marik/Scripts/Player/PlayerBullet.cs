@@ -1,6 +1,4 @@
 using System.Collections.Generic;
-using Unity.Tutorials.Editor;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerBulletBase : MonoBehaviour

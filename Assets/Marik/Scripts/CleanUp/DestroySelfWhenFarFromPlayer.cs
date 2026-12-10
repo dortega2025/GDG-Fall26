@@ -1,6 +1,5 @@
-using UnityEditor.UI;
+
 using UnityEngine;
-using UnityEngine.AdaptivePerformance;
 
 public class DestroySelfWhenFarFromPlayer : MonoBehaviour
 {

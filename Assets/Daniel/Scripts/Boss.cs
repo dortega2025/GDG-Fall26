@@ -1,9 +1,6 @@
 using System.Collections;
 using System.Linq;
 using TMPro;
-using Unity.Tutorials.Editor;
-using Unity.VisualScripting;
-using Unity.VisualScripting.Dependencies.Sqlite;
 using UnityEngine;
 
 public class Boss : MonoBehaviour
