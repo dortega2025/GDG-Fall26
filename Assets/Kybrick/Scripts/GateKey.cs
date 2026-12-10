@@ -7,18 +7,16 @@ public class GateKey : MonoBehaviour
     [SerializeReference] private Sprite BActive;
     [SerializeReference] private SpriteRenderer Render;
 
+    public void Activate()
+    {
+        Active = false;
+    }
+
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("PBullet"))
+        if(collision.gameObject.tag == "PBullet")
         {
-            if (Active)
-            {
-                Active = false;
-            }
-            else
-            {
-                Active = true;
-            }
+            Active = false;
         }
     }
     public void Update()

@@ -9,7 +9,7 @@ public class GreenFlameBlades : MonoBehaviour
     [SerializeReference] private Rigidbody2D RB;
     [SerializeReference] private Health health;
     [SerializeReference] private GameObject HealthLogic;
-    [SerializeReference] private GameObject Player;
+    [SerializeReference] private GameObject[] Player;
     [SerializeReference] private PlayerInput PlayerI;
 
     private float timer;
@@ -17,7 +17,7 @@ public class GreenFlameBlades : MonoBehaviour
     private bool Activatable = true;
     void Start()
     {
-        Player = GameObject.Find("Player ");
+        Player = GameObject.FindGameObjectsWithTag("Player");
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
     }
@@ -25,6 +25,7 @@ public class GreenFlameBlades : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        GameObject player = Player[0];
         timer += Time.deltaTime;
         if (timer >= Life)
         {
@@ -32,7 +33,7 @@ public class GreenFlameBlades : MonoBehaviour
         }
         if(timer >= ActivateTime&&Activatable)
         {
-             DIR = Player.transform.position - transform.position;
+             DIR = player.transform.position - transform.position;
             float angle = Mathf.Atan2(DIR.y, DIR.x) * Mathf.Rad2Deg+90;
             angle = Mathf.Repeat(angle, 360);
             angle = angle - transform.rotation.z;
@@ -40,7 +41,7 @@ public class GreenFlameBlades : MonoBehaviour
         }
         else if(Activatable)
         {
-            Vector3 DIR = Player.transform.position - transform.position;
+            Vector3 DIR = player.transform.position - transform.position;
             float angle = Mathf.Atan2(DIR.y, DIR.x) * Mathf.Rad2Deg;
             angle = Mathf.Repeat(angle, 360);
             angle = angle - transform.rotation.z;
@@ -54,7 +55,8 @@ public class GreenFlameBlades : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.gameObject == Player)
+        GameObject player = Player[0];
+        if (collision.gameObject == player)
         {
             Debug.Log("Heya You got hit by blades");
             health.TakeDamage(5);

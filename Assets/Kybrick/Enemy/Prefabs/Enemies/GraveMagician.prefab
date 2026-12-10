@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3255338001842622548}
   - component: {fileID: 8790159509821988322}
   - component: {fileID: 6472334522518087757}
+  - component: {fileID: 3925019265037865644}
   m_Layer: 0
   m_Name: GraveMagician
   m_TagString: Untagged
@@ -140,6 +141,34 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 3.5}
   m_EdgeRadius: 0
+--- !u!114 &3925019265037865644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 905642573169306297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3ec44524ef73f7f8a2cfda959ddff6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::enemyTakeDamage
+  myHealth: 50
+  defence: 3
+  invinciblityTime: 0.1
+  lockDamage: 0
+  dontDestoryOn0Hp: 0
+  activateFunction: 0
+  functionName: 
+  instantiateOnDestroy: 0
+  prefab: {fileID: 0}
+  deathToon: {fileID: 0}
+  OnHitSound: {fileID: 0}
+  OnInvincibilityHitSound: {fileID: 0}
+  damage: -1
+  defenceShred: 1
+  defenceIgnore: 0
+  ignoreDamage: 0
 --- !u!1 &1437503504223314599
 GameObject:
   m_ObjectHideFlags: 0

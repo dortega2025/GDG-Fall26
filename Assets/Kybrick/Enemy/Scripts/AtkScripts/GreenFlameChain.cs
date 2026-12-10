@@ -11,13 +11,13 @@ public class GreenFlameChain : MonoBehaviour
 
     [SerializeReference] private Rigidbody2D RB;
     [SerializeReference] private GameObject HealthLogic;
-    [SerializeReference] private GameObject Player;
+    [SerializeReference] public GameObject[] Player;
     private float timer;
     private Vector3 DIR;
     private bool Activatable = true;
     void Start()
     {
-        Player = GameObject.Find("Player ");
+        Player = GameObject.FindGameObjectsWithTag("Player");
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
     }
@@ -25,13 +25,14 @@ public class GreenFlameChain : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        GameObject player = Player[0];
         timer += Time.deltaTime;
         if (timer >= Life)
         {
             Destroy(gameObject);
         }
-        DIR = Player.transform.position - transform.position;
-        if (Vector2.Distance(transform.position, Player.transform.position) >= ChaseDist)
+        DIR = player.transform.position - transform.position;
+        if (Vector2.Distance(transform.position, player.transform.position) >= ChaseDist)
         {
             RB.AddForce(DIR.normalized * Speed * ChaseMult * Time.deltaTime, ForceMode2D.Impulse);
             transform.Rotate(Vector3.forward, RotSpeed*ChaseMult);
@@ -45,7 +46,8 @@ public class GreenFlameChain : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject == Player)
+        GameObject player = Player[0];
+        if (collision.gameObject == player)
         {
             Debug.Log("Heya You got hit by chain");
             health.TakeDamage(5);

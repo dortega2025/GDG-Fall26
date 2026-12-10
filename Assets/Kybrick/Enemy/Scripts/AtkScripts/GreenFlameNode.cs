@@ -12,7 +12,7 @@ public class GreenFlameNode : MonoBehaviour
     [SerializeField] private float GravCheck;
     [SerializeReference] private Health health;
     [SerializeReference] private GameObject HealthLogic;
-    [SerializeReference] private GameObject Player;
+    [SerializeReference] private GameObject[] Player;
 
     public int RandomMax;
     private int RNG;
@@ -22,13 +22,13 @@ public class GreenFlameNode : MonoBehaviour
     {
         RNG = Random.Range(-RandomMax, RandomMax);
         speed += RNG;
-        Player = GameObject.Find("Player ");
+        Player = GameObject.FindGameObjectsWithTag("Player");
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
     }
     void Update()
     {
-
+        
         LifeSpan -= Time.deltaTime;
         if (LifeSpan < GravCheck)
         {
@@ -45,7 +45,8 @@ public class GreenFlameNode : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject == Player)
+        GameObject player = Player[0];
+        if (collision.gameObject == player)
         {
             Debug.Log("Heya You got hit by resting node");
             health.TakeDamage(5);
@@ -54,7 +55,8 @@ public class GreenFlameNode : MonoBehaviour
     }
     public void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject == Player)
+        GameObject player = Player[0];
+        if (collision.gameObject == player)
         {
             Debug.Log("Heya You got hit by flying node");
             health.TakeDamage(10);

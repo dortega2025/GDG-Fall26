@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 850866675383593157}
   - component: {fileID: 92876105169488964}
+  - component: {fileID: 8819781347060362235}
   - component: {fileID: 2636900268209127492}
   - component: {fileID: 8937748801858465031}
   - component: {fileID: 4591840028620171134}
@@ -95,6 +96,34 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &8819781347060362235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1433390691509259691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3ec44524ef73f7f8a2cfda959ddff6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::enemyTakeDamage
+  myHealth: 25
+  defence: 2
+  invinciblityTime: 0.3
+  lockDamage: 0
+  dontDestoryOn0Hp: 0
+  activateFunction: 0
+  functionName: 
+  instantiateOnDestroy: 0
+  prefab: {fileID: 0}
+  deathToon: {fileID: 0}
+  OnHitSound: {fileID: 0}
+  OnInvincibilityHitSound: {fileID: 0}
+  damage: -1
+  defenceShred: 1
+  defenceIgnore: 0
+  ignoreDamage: 0
 --- !u!114 &2636900268209127492
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6428242751868681585}
   - component: {fileID: 8162880041507130985}
   - component: {fileID: 6254487136790490740}
+  - component: {fileID: 7472320072258491084}
   - component: {fileID: 8817676530426789106}
   - component: {fileID: 3003314610248759286}
   m_Layer: 0
@@ -122,6 +123,34 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &7472320072258491084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8412667172004457253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3ec44524ef73f7f8a2cfda959ddff6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::enemyTakeDamage
+  myHealth: 1
+  defence: 1
+  invinciblityTime: 0
+  lockDamage: 0
+  dontDestoryOn0Hp: 1
+  activateFunction: 1
+  functionName: Activate
+  instantiateOnDestroy: 0
+  prefab: {fileID: 0}
+  deathToon: {fileID: 0}
+  OnHitSound: {fileID: 0}
+  OnInvincibilityHitSound: {fileID: 0}
+  damage: -1
+  defenceShred: 1
+  defenceIgnore: 0
+  ignoreDamage: 0
 --- !u!61 &8817676530426789106
 BoxCollider2D:
   m_ObjectHideFlags: 0

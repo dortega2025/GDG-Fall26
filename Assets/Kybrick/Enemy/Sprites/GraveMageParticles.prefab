@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 3582829454717779463}
   - component: {fileID: 3606508473082830638}
   - component: {fileID: 6261627408345934446}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: Particle System (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2341,7 +2341,7 @@ GameObject:
   - component: {fileID: 4681252874213803835}
   - component: {fileID: 46327425645425494}
   - component: {fileID: 3301038716925074468}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: Particle System
   m_TagString: Untagged
   m_Icon: {fileID: 0}

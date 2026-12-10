@@ -7,7 +7,7 @@ public class GraveMagician : MonoBehaviour
     //[SerializeReference] private;
     [SerializeReference] private Health health;
     [SerializeReference] private PlayerInput PlayerI;
-    [SerializeReference] private GameObject Player;
+    [SerializeReference] private GameObject[] Player;
     [SerializeReference] private GameObject HealthLogic;
 
     [Header("Stats")]
@@ -50,15 +50,15 @@ public class GraveMagician : MonoBehaviour
         TopRestingPos = new Vector3(0, -0.036F, 0);
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
-        Player = GameObject.Find("Player");
-        PlayerI = Player.GetComponent<PlayerInput>();
+        Player = GameObject.FindGameObjectsWithTag("Player");
+        PlayerI = Player[0].GetComponent<PlayerInput>();
     }
 
     // Update is called once per frame
     public void Update()
     {
-
-        if (Vector2.Distance(ATKGen.transform.position,Player.transform.position)<=AtkRange) 
+        GameObject player = Player[0];
+        if (Vector2.Distance(ATKGen.transform.position,player.transform.position)<=AtkRange) 
         {
             PlayerInRange = true;
             if(AtkTimer- 1*Time.deltaTime >= 0)
@@ -79,6 +79,7 @@ public class GraveMagician : MonoBehaviour
                         ParticleOn = false;
                         GameObject ATKP = Instantiate(ATKWindUpParticles);
                         ATKP.transform.position = transform.position;
+                        ATKP.transform.position = new Vector3(transform.position.x, transform.position.y, 5);
                     }
                     WindUpTimer -= 1 * Time.deltaTime;
                 }
@@ -95,7 +96,7 @@ public class GraveMagician : MonoBehaviour
                 ATK.transform.position = ATKGen.transform.position;
                 Vector2 Aim = transform.position;
                 Vector2 Dir;
-                if (Player.transform.position.x <= transform.position.x)
+                if (player.transform.position.x <= transform.position.x)
                 {
                     Aim.x += BulletSpd;
                     Dir = new Vector2(ATKGen.transform.position.x - Aim.x, 0);

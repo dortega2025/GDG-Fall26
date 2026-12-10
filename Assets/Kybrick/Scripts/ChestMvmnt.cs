@@ -14,7 +14,7 @@ public class ChestMvmnt : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("PBullet"))
+        if (collision.gameObject.tag == "PBullet")
         {
             Corpse.TakeDamage(Chest);
         }

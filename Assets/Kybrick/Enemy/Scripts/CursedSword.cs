@@ -15,7 +15,7 @@ public class CursedSword : MonoBehaviour
     [SerializeField] private float HP;
     [SerializeField] private float Def;
     [SerializeReference] private Rigidbody2D RB;
-    private GameObject Player;
+    private GameObject[] Player;
     private float timer;
     private Vector3 DIR;
     private bool Attacking;
@@ -25,14 +25,15 @@ public class CursedSword : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Player = GameObject.Find("Player");
-        PlayerI = Player.GetComponent<PlayerInput> ();
+        Player = GameObject.FindGameObjectsWithTag("Player");
+        PlayerI = Player[0].GetComponent<PlayerInput> ();
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
     }
 
     public void Update()
     {
+        GameObject player = Player[0];
         if (Attacking)
         {
             timer -= Time.deltaTime;
@@ -44,7 +45,7 @@ public class CursedSword : MonoBehaviour
                 Wow.transform.localPosition = new Vector3(0, -1.75F, 1);
                 Wow.transform.localScale = new Vector3(2, 1, 2);
                 Wow.transform.rotation = transform.rotation;
-                DIR = Player.transform.position - transform.position;
+                DIR = player.transform.position - transform.position;
             }
             else if (timer < 0)
             {
@@ -59,10 +60,10 @@ public class CursedSword : MonoBehaviour
                 transform.Rotate(Vector3.forward, RotSpd);
             }
         }
-        else if (Vector2.Distance(Player.transform.position, transform.position) <= AggroRange)
+        else if (Vector2.Distance(player.transform.position, transform.position) <= AggroRange)
         {
-            transform.position = Vector2.MoveTowards(transform.position, Player.transform.position, (FlySpd / 3)*Time.deltaTime);
-            if(Vector2.Distance(Player.transform.position, transform.position) <= AtkRange)
+            transform.position = Vector2.MoveTowards(transform.position, player.transform.position, (FlySpd / 3)*Time.deltaTime);
+            if(Vector2.Distance(player.transform.position, transform.position) <= AtkRange)
             {
                 Attacking = true;
                 timer = AtkTimer;
@@ -71,7 +72,7 @@ public class CursedSword : MonoBehaviour
             }
         }
 
-        if(Attacking&& Vector2.Distance(Player.transform.position, transform.position) >= AggroRange)
+        if(Attacking&& Vector2.Distance(player.transform.position, transform.position) >= AggroRange)
         {
             if (returning)
             {
@@ -82,8 +83,8 @@ public class CursedSword : MonoBehaviour
             else
             {
                 transform.rotation = Quaternion.Euler(0, 0, 0);
-                transform.position = Vector2.MoveTowards(transform.position, Player.transform.position, (FlySpd)*Time.deltaTime);
-                if (Vector2.Distance(Player.transform.position, transform.position) <= AggroRange)
+                transform.position = Vector2.MoveTowards(transform.position, player.transform.position, (FlySpd)*Time.deltaTime);
+                if (Vector2.Distance(player.transform.position, transform.position) <= AggroRange)
                 {
                     Attacking = false;
                 }
@@ -94,7 +95,8 @@ public class CursedSword : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject == Player&&Attacking)
+        GameObject player = Player[0];
+        if (collision.gameObject == player&&Attacking)
         {
             Debug.Log("Heya You got hit");
             health.TakeDamage(10);

@@ -7,7 +7,7 @@ public class EnemyTurret : MonoBehaviour
     [SerializeReference] private GameObject Square;
     [SerializeReference] private GameObject Triangle;
     [SerializeReference] private GameObject Generator;
-    [SerializeReference] private GameObject Player;
+    [SerializeReference] private GameObject[] Player;
     public float AtkSpd;
     public float BulletSpd;
     float AtkTimer;
@@ -15,7 +15,7 @@ public class EnemyTurret : MonoBehaviour
     bool On;
     private void Start()
     {
-        //Player = GameObject.Find("Player");
+        Player = GameObject.FindGameObjectsWithTag("Player");
     }
     private void Update()
     {
@@ -43,7 +43,8 @@ public class EnemyTurret : MonoBehaviour
     }
     void CheckDistance()
     {
-        if (Vector2.Distance(transform.position,Player.transform.position)<=AggroRange)
+        GameObject player = Player[0];
+        if (Vector2.Distance(transform.position,player.transform.position)<=AggroRange)
         {
             On = true;
         }

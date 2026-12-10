@@ -5,7 +5,7 @@ public class LivingTorch : MonoBehaviour
     [Header("Standard")]
     [SerializeReference] private Health health;
     [SerializeReference] private PlayerInput PlayerI;
-    [SerializeReference] private GameObject Player;
+    [SerializeReference] private GameObject[] Player;
     [SerializeReference] private GameObject HealthLogic;
     [SerializeReference] private SpriteRenderer Sprites;
     [SerializeReference] private Rigidbody2D RB;
@@ -29,8 +29,8 @@ public class LivingTorch : MonoBehaviour
 
     void Start()
     {
-        Player = GameObject.Find("Player");
-        PlayerI = Player.GetComponent<PlayerInput>();
+        Player = GameObject.FindGameObjectsWithTag("Player");
+        PlayerI = Player[0].GetComponent<PlayerInput>();
         HealthLogic = GameObject.Find("HealthLogic");
         health = HealthLogic.GetComponent<Health>();
         Awake = false;
@@ -40,16 +40,17 @@ public class LivingTorch : MonoBehaviour
 
     void Update()
     {
+        GameObject player = Player[0];
         CheckRange();
         if (Awake)
         {
             RB.freezeRotation = false;
-            Vector2 Dir = transform.position - Player.transform.position;
+            Vector2 Dir = transform.position - player.transform.position;
             float angle = Mathf.Atan2(Dir.y, Dir.x) * Mathf.Rad2Deg - 90;
             angle = Mathf.Repeat(angle, 360);
             angle = angle - transform.rotation.z;
             transform.rotation = Quaternion.Euler(0, 0, angle);
-            transform.position = Vector2.MoveTowards(transform.position, Player.transform.position, ASpd*Time.deltaTime);
+            transform.position = Vector2.MoveTowards(transform.position, player.transform.position, ASpd*Time.deltaTime);
         }
         else
         {
@@ -61,9 +62,10 @@ public class LivingTorch : MonoBehaviour
     }
     public void CheckRange()
     {
+        GameObject player = Player[0];
         if (Awake)
         {
-            if(Vector2.Distance(Player.transform.position,transform.position)<= AAggroRange)
+            if(Vector2.Distance(player.transform.position,transform.position)<= AAggroRange)
             {
 
             }
@@ -74,7 +76,7 @@ public class LivingTorch : MonoBehaviour
 
             }
         }
-        else if (Vector2.Distance(Player.transform.position, transform.position) <= HAggroRange)
+        else if (Vector2.Distance(player.transform.position, transform.position) <= HAggroRange)
         {
             Awake = true;
             Sprites.sprite = ASprite;
@@ -82,6 +84,7 @@ public class LivingTorch : MonoBehaviour
     }
     public void OnCollisionEnter2D(Collision2D collision)
     {
+        GameObject player = Player[0];
         if (collision.gameObject.CompareTag("PBullet"))
         {
             if (Awake)
@@ -103,7 +106,7 @@ public class LivingTorch : MonoBehaviour
                 Destroy(gameObject);
             }
         }
-        if(collision.gameObject == Player)
+        if(collision.gameObject == player)
         {
             if (Awake)
             {

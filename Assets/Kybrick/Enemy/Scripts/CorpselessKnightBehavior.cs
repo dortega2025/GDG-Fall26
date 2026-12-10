@@ -26,7 +26,7 @@ public class CorpselessKnightBehavior : MonoBehaviour
     [SerializeField] float HeadSpd;//how fast it moves
     [SerializeField] float HeadDistTol;
     [SerializeField] GameObject Head;
-    public GameObject Player;
+    public GameObject[] Player;
     [SerializeField] GameObject CurrentPnt;// where they are at
     [SerializeField] GameObject NextPnt;// where they will go next
     [SerializeField] GameObject LastPnt;// where they were last
@@ -93,7 +93,7 @@ public class CorpselessKnightBehavior : MonoBehaviour
 
     private bool HeadAlive = true;
     private bool ChestAlive = true;
-    private PlayerInput PlayerI;
+    public PlayerInput PlayerI;
     private float count;
     private int RNG;
     public void Start()
@@ -102,11 +102,13 @@ public class CorpselessKnightBehavior : MonoBehaviour
         HeadWaitingTime = HeadWaitingMax;
         HeadAtkTimer = 5;
         ChestChestAtkTimer = 10;
-        Player = GameObject.Find("Player ");//finds KYBRICK's player specifically
-        PlayerI = Player.GetComponent<PlayerInput>();//gets the input system from the player
+        Player = GameObject.FindGameObjectsWithTag("Player");
+        PlayerI = Player[0].GetComponent<PlayerInput>();//gets the input system from the player
     }
     public void Update()
     {
+        Upkeep();
+        GameObject player = Player[0];
         Timers();
         if (!HeadWaiting&&!HeadBusy)//if the head is not doing anything at all and is ready to move
         {
@@ -197,11 +199,11 @@ public class CorpselessKnightBehavior : MonoBehaviour
 
         if (HeadBusy && HeadJob == 3)//Blades attack, spin around player and fire ffour blades that lock on 
         {
-            if (DistCheck(Head, Player, 6))//I couldnt figure out it rotating to look at player as it orbits player
+            if (DistCheck(Head, player, 6))//I couldnt figure out it rotating to look at player as it orbits player
             {
 
                 float angle = Time.time * ((HeadSpd/5)*-1);
-                var positionCenterObject = Player.transform.position;
+                var positionCenterObject = player.transform.position;
 
                 var x = positionCenterObject.x + Mathf.Cos(angle) * 6;
                 var y = positionCenterObject.y + Mathf.Sin(angle) * 6;
@@ -224,8 +226,8 @@ public class CorpselessKnightBehavior : MonoBehaviour
               
             }
             else//if not close enough, get close enough 
-            {
-                Head.transform.position = Vector2.MoveTowards(Head.transform.position, Player.transform.position, (HeadSpd) * Time.deltaTime);
+            { 
+                Head.transform.position = Vector2.MoveTowards(Head.transform.position, player.transform.position, (HeadSpd) * Time.deltaTime);
             }
         }
 
@@ -313,7 +315,7 @@ public class CorpselessKnightBehavior : MonoBehaviour
             }
             else
             {
-                Vector3 DIR = Player.transform.position - Chest.transform.position;
+                Vector3 DIR = player.transform.position - Chest.transform.position;
                 
                 float angle = Mathf.Atan2(DIR.y, DIR.x) * Mathf.Rad2Deg-90;
                 angle = Mathf.Repeat(angle, 360);
@@ -674,7 +676,7 @@ public class CorpselessKnightBehavior : MonoBehaviour
     }
   public void TakeDamage(bool Who)//Each child object/body part has a code with bool Chest if chest yes if chest no they tell this who got hurt
     {
-
+       
         if (Who == true)//ChestWasHit
         {
             ChestHP -= (PlayerI.Atk/ChestDef);
@@ -693,11 +695,23 @@ public class CorpselessKnightBehavior : MonoBehaviour
                 HeadAlive = false;
             }
         }
+       
+
+    }
+    public void Upkeep()
+    {
+        if (!GameObject.Find("CorpselessHead"))
+        {
+            HeadAlive = false;
+        }
+        if (!GameObject.Find("CorpselessChest"))
+        {
+            ChestAlive = false;
+        }
         if (!ChestAlive && !HeadAlive)//die
         {
             Destroy(Door);
             Destroy(gameObject);
         }
-
     }
 }
