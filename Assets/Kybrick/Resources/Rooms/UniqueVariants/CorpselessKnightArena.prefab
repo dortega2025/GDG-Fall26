@@ -249,7 +249,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4101182349002381311}
-  - {fileID: 179319111683137382}
+  - {fileID: 2281563448610976243}
   - {fileID: 7464844778691582472}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1626,6 +1626,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3884389545610586578}
     m_Modifications:
+    - target: {fileID: 896297323998839469, guid: 78bd6345425faf34eb4cd5d69207783b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3747349233026652072, guid: 78bd6345425faf34eb4cd5d69207783b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 44.48
@@ -1703,14 +1707,14 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 78bd6345425faf34eb4cd5d69207783b, type: 3}
---- !u!4 &179319111683137382 stripped
+--- !u!4 &2281563448610976243 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 3747349233026652072, guid: 78bd6345425faf34eb4cd5d69207783b, type: 3}
+  m_CorrespondingSourceObject: {fileID: 3014577568466991421, guid: 78bd6345425faf34eb4cd5d69207783b, type: 3}
   m_PrefabInstance: {fileID: 3926104843884497102}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &5817644480172250582 stripped
+--- !u!1 &4182746908738488931 stripped
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 7403987438957288728, guid: 78bd6345425faf34eb4cd5d69207783b, type: 3}
+  m_CorrespondingSourceObject: {fileID: 896297323998839469, guid: 78bd6345425faf34eb4cd5d69207783b, type: 3}
   m_PrefabInstance: {fileID: 3926104843884497102}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &4616607862033545213
@@ -2406,7 +2410,7 @@ PrefabInstance:
     - target: {fileID: 8165855298720462761, guid: 03b084ca1fa29734aba0133897ac47b7, type: 3}
       propertyPath: ActivateThis
       value: 
-      objectReference: {fileID: 5817644480172250582}
+      objectReference: {fileID: 4182746908738488931}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -29,7 +29,7 @@ public class Bullet : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        //health.GetComponent<Health>().TakeDamage(5);
+        if (collision.CompareTag("Player")) health.GetComponent<Health>().TakeDamage(5);
         Destroy(gameObject);
     }
 }

@@ -36,7 +36,7 @@ public class EnemyTurret : MonoBehaviour
                 direction.z = 0;
                 direction = direction.normalized;
                 Atk = Instantiate(Bullet, Generator.transform.position, Quaternion.Euler(0, 0, angle));
-                Atk.GetComponent<Rigidbody2D>().AddForce((direction * BulletSpd)*-1, ForceMode2D.Impulse); 
+                Atk.GetComponent<Rigidbody2D>().AddForce((direction * BulletSpd), ForceMode2D.Impulse); 
             }
         }
             CheckDistance();        

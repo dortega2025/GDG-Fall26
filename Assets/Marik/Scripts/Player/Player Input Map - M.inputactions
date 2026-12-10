@@ -190,6 +190,17 @@
                 },
                 {
                     "name": "",
+                    "id": "89d302f0-21f9-46b9-b694-5e17ef001335",
+                    "path": "<Keyboard>/w",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "1361eabc-8784-46f0-88c5-f092fe8c8018",
                     "path": "<Mouse>/leftButton",
                     "interactions": "",
