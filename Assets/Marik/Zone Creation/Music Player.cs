@@ -12,6 +12,7 @@ public class MusicPlayer : MonoBehaviour
     [SerializeField] private bool fade = false;
     [SerializeField] private int currPlayer;
     [SerializeField] private int nextPlayer;
+    [SerializeField] private float defaultVolume = 1;
 
     void Awake()
     {
@@ -19,15 +20,27 @@ public class MusicPlayer : MonoBehaviour
         currPlayer = 0;
         nextPlayer = 1;
         audioSources = GetComponents<AudioSource>();
+        foreach(AudioSource source in audioSources)
+        {
+            source.volume = defaultVolume;
+        }
+    }
+    public void UpdateVolume(float vol)
+    {
+        defaultVolume = vol;
+        foreach(AudioSource source in audioSources)
+        {
+            source.volume = vol;
+        }
     }
     void FixedUpdate()
     {
         transform.position = Player.transform.position;
         if (isTransitioning)
         {
-            audioSources[nextPlayer].volume += .01f;
-            audioSources[currPlayer].volume -= .01f;
-            if (audioSources[nextPlayer].volume == 1) 
+            audioSources[nextPlayer].volume += .005f;
+            audioSources[currPlayer].volume -= .005f;
+            if (audioSources[nextPlayer].volume >= defaultVolume) 
             {
                 isTransitioning = false; 
                 audioSources[currPlayer].Pause();
@@ -40,7 +53,7 @@ public class MusicPlayer : MonoBehaviour
         {
             if (audioSources[currPlayer].volume > 0)
             {
-                audioSources[currPlayer].volume -= .01f;
+                audioSources[currPlayer].volume -= .005f;
             }
             else
             {

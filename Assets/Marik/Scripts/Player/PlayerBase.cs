@@ -54,6 +54,7 @@ public class PlayerBase : MonoBehaviour
 
     //Other
     private float normSpeed;
+    private Vector2 rJoyStickVector = new Vector2(0,0);
 
     void Start()
     {
@@ -207,23 +208,7 @@ public class PlayerBase : MonoBehaviour
             sprRen.flipX = true;
         }
     }
-
-    private void Turn()
-    {
-        return;
-        if (IsFacingRight)
-        {
-            sprRen.flipX = false;
-            IsFacingRight = true;
-        }
-        else
-        {
-            sprRen.flipX = true;
-            IsFacingRight = false;
-        }
-    }
     
-
     ///Gun Control
     public void StanderedFire(InputAction.CallbackContext context)
     {
@@ -256,6 +241,19 @@ public class PlayerBase : MonoBehaviour
         if (standeredFireHeld) Debug.Log("Player Is Holding");
     }
 
+    public void RightJoyStick(InputAction.CallbackContext context)
+    {
+        try 
+        {
+            rJoyStickVector = context.ReadValue<Vector2>();
+            if (Vector2.Distance(rJoyStickVector, Vector2.zero) > .05) playerGunScript.aimingByMouseCursor = false;
+        }
+        catch{}
+    }
+    public Vector2 GetRightJoystickVector()
+    {
+        return rJoyStickVector;
+    }
 
     ///Other
     public void InintMovePause()

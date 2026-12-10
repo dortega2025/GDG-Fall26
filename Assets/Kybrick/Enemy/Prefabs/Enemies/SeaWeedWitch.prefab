@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3036273070016857814}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: GeneratorOfBeam
   m_TagString: Untagged
   m_Icon: {fileID: 6519382022992737161, guid: 0000000000000000d000000000000000, type: 0}
@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 42668828350272050}
   - component: {fileID: 5636604503567240171}
   - component: {fileID: 3093182607879449372}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: seeweewee
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -191,6 +191,8 @@ MonoBehaviour:
   AtkObC: {fileID: 0}
   ProbabilityC: 100
   AtkCoolDwnC: 8
+  Door: {fileID: 0}
+  Self: {fileID: 0}
   DistTolerance: 0
 --- !u!1 &4163645941372325277
 GameObject:
@@ -201,7 +203,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2953999926898666767}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: NodeLU
   m_TagString: Untagged
   m_Icon: {fileID: 4162164826716764455, guid: 0000000000000000d000000000000000, type: 0}
@@ -232,7 +234,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5584761173862477125}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: SeaWeedWitch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -266,7 +268,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5068155162518054264}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: GameObject (1)
   m_TagString: Untagged
   m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}

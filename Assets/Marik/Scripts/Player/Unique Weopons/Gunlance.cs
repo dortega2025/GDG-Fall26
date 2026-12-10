@@ -24,8 +24,9 @@ public class Gunlance : PlayerGunBase
     public float timeTillUnpauseMovement = 0;
     void FixedUpdate()
     {
-        FlipWeoponXIfNeeded();
         GenUpdate();
+        FlipWeoponXIfNeeded();
+        
         if (timeTillUnpauseMovement > 0)
         {
             timeTillUnpauseMovement--;
